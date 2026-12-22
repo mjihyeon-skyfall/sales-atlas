@@ -1,0 +1,1796 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "title": "AppLovin, Criteo 인수 구속력 있는 제안 발표",
+      "published": "2026-12-16",
+      "source": "AppLovin 투자자 공시",
+      "url": "https://investors.applovin.com/news/news-details/2026/AppLovin-Submits-Binding-Offer-to-Acquire-Criteo-for-27-50-Per-Share-in-Cash-to-Accelerate-Growth-of-Consumer-Advertising-Business/default.aspx",
+      "summary": "주당 27.50달러 현금으로 약 15억 달러 가치의 인수를 추진한다고 밝혔다. 완료된 인수는 아니다.",
+      "action": "게임 광고 플랫폼의 커머스·리테일 광고 확장과 국내 시장 포지셔닝을 관찰한다.",
+      "caution": "확정 계약·규제 승인 및 완료 여부를 추후 확인한다.",
+      "category": "AI·앱수익화",
+      "tags": [
+        "애드테크",
+        "M&A"
+      ],
+      "id": "N01",
+      "type": "news",
+      "added": "2026-12-22",
+      "status": "공식 발표"
+    },
+    {
+      "title": "Skydive, Windows 데스크톱 지원 확대",
+      "published": "2026-12-18",
+      "source": "OpenAI 공식 발표",
+      "url": "https://openai.com/ko-KR/index/meet-skydive/",
+      "summary": "12월 14일 공개된 컴퓨터 조작 인터페이스가 18일 Windows 앱에도 제공된다고 발표됐다.",
+      "action": "반복적인 리서치, CRM 업데이트, 제안 준비의 업무 시간 단축을 시험한다.",
+      "caution": "지원 범위와 속도 개선은 공식 발표 기준이며 환경별 확인이 필요하다.",
+      "category": "AI·앱수익화",
+      "tags": [
+        "AI 에이전트",
+        "업무자동화"
+      ],
+      "id": "N02",
+      "type": "news",
+      "added": "2026-12-22",
+      "status": "공식 발표"
+    },
+    {
+      "title": "AppsFlyer, 2026 앱 마케팅 지출 1,420억 달러 발표",
+      "published": "2026-12-08",
+      "source": "AppsFlyer 공식 보고서",
+      "url": "https://www.appsflyer.com/company/newsroom/pr/app-ad-spend-chatgpt/",
+      "summary": "연간 데이터 트렌드 보고서에 따르면 신규 사용자 획득에 1,020억 달러, 리타기팅에 약 403억 달러를 집계했다.",
+      "action": "광고주 예산과 채널 다변화 추세를 수익화 제안에 참고한다.",
+      "caution": "AppsFlyer의 데이터 및 표본 기반 결과다.",
+      "category": "AI·앱수익화",
+      "tags": [
+        "UA",
+        "시장리포트"
+      ],
+      "id": "N03",
+      "type": "news",
+      "added": "2026-12-22",
+      "status": "공식 발표"
+    },
+    {
+      "title": "OpenAI·Salesforce, GTM 업무 통합 확대",
+      "published": "2026-12-02",
+      "source": "OpenAI 공식 발표",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership/",
+      "summary": "Salesforce 영업·마케팅·Revenue Cloud의 업무를 ChatGPT와 에이전트에 연결하는 확장 파트너십을 발표했다.",
+      "action": "CRM 기록·주간 파이프라인 리뷰·미팅 준비 자동화 방안을 검토한다.",
+      "caution": "향상된 플러그인은 베타이며 실제 제공 범위를 확인한다.",
+      "category": "AI·앱수익화",
+      "tags": [
+        "CRM",
+        "AI 에이전트"
+      ],
+      "id": "N04",
+      "type": "news",
+      "added": "2026-12-22",
+      "status": "공식 발표"
+    },
+    {
+      "title": "6sense, 2026 B2B 구매경험 연구 공개",
+      "published": "2026-11-02",
+      "source": "6sense 공식 발표",
+      "url": "https://6sense.com/news/6sense-research-finds-that-vendors-need-to-be-known-and-preferred-before-the-buying-journey-begins",
+      "summary": "구매 여정 전에 후보로 인지되고 선호되는 공급업체의 중요성을 다룬 연간 연구가 공개됐다.",
+      "action": "아웃바운드와 함께 고객에게 유용한 콘텐츠·업계 사례를 꾸준히 공유할 방안을 검토한다.",
+      "caution": "조사 주체, 방법론, 지역·표본 차이를 고려한다.",
+      "category": "세일즈 전략",
+      "tags": [
+        "B2B 구매",
+        "브랜드"
+      ],
+      "id": "N05",
+      "type": "news",
+      "added": "2026-12-22",
+      "status": "공식 발표"
+    },
+    {
+      "id": "K01",
+      "type": "knowledge",
+      "category": "세일즈 전략",
+      "title": "SPIN: 질문으로 필요를 발견하기",
+      "summary": "상황·문제·파급효과·해결가치의 흐름으로 구매 이유를 고객과 함께 구체화한다.",
+      "action": "현 운영에서 느끼는 불편, 매출·리소스 영향을 차례로 질문한다.",
+      "caution": "질문 목록 암기보다 상황에 맞춘 대화가 중요하다.",
+      "source": "Huthwaite International · SPIN",
+      "url": "https://www.huthwaiteinternational.com/spin-methodology",
+      "tags": [
+        "디스커버리",
+        "질문법"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K02",
+      "type": "knowledge",
+      "category": "세일즈 전략",
+      "title": "Situation 질문은 필요한 것만",
+      "summary": "공개된 정보는 사전 조사하고 확인되지 않은 중요 사실에 시간을 쓴다.",
+      "action": "앱 소개와 과금 모델을 파악하고 실제 재화 활용 정책만 확인한다.",
+      "caution": "정보가 최신인지 검증한다.",
+      "source": "Huthwaite International · SPIN",
+      "url": "https://www.huthwaiteinternational.com/spin-methodology",
+      "tags": [
+        "미팅준비",
+        "질문법"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K03",
+      "type": "knowledge",
+      "category": "세일즈 전략",
+      "title": "Problem에서 Implication으로",
+      "summary": "불편이 업무나 성과에 만드는 영향을 이해해야 해결 우선순위를 파악할 수 있다.",
+      "action": "미수익화 유저 비중, 기회 손실, 운영 부담을 고객 기준으로 질문한다.",
+      "caution": "파급효과를 부풀리지 않는다.",
+      "source": "Huthwaite International · SPIN",
+      "url": "https://www.huthwaiteinternational.com/spin-methodology",
+      "tags": [
+        "페인포인트",
+        "가치제안"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K04",
+      "type": "knowledge",
+      "category": "세일즈 전략",
+      "title": "Need-payoff 질문",
+      "summary": "해결되었을 때 얻는 이점을 고객 자신의 언어로 설명하도록 돕는다.",
+      "action": "추가 수익이 생기면 어떤 KPI나 사업에 재투자할지 묻는다.",
+      "caution": "유도신문보다 열린 질문을 사용한다.",
+      "source": "Huthwaite International · SPIN",
+      "url": "https://www.huthwaiteinternational.com/spin-methodology",
+      "tags": [
+        "가치제안",
+        "디스커버리"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K05",
+      "type": "knowledge",
+      "category": "세일즈 전략",
+      "title": "MEDDPICC 기회 평가",
+      "summary": "지표, 구매권자, 기준, 절차, 계약, 문제, 내부 지지자, 경쟁을 구조적으로 확인한다.",
+      "action": "딜마다 확인된 항목과 미확인 항목을 나눠 기록한다.",
+      "caution": "기계적 체크박스가 아니라 딜을 이해하는 수단이다.",
+      "source": "MEDDICC · MEDDPICC",
+      "url": "https://meddicc.com/resources/spiced-sales-methodology-vs-meddpicc-meddicc",
+      "tags": [
+        "딜관리",
+        "프레임워크"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K06",
+      "type": "knowledge",
+      "category": "세일즈 전략",
+      "title": "경제적 구매권자 찾기",
+      "summary": "호의적인 실무자와 최종 예산·계약 승인권자는 다를 수 있다.",
+      "action": "매출 책임자와 신규 사업 승인 주체를 각각 파악한다.",
+      "caution": "실무 담당자의 관계를 우회하지 않는다.",
+      "source": "MEDDICC · Economic Buyer",
+      "url": "https://meddicc.com/what-is-meddpicc/economic-buyer",
+      "tags": [
+        "의사결정",
+        "계정전략"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K07",
+      "type": "knowledge",
+      "category": "세일즈 전략",
+      "title": "의사결정 기준 파악",
+      "summary": "선택 기준은 경제성, 기술, 운영 관계 등 여러 차원이다.",
+      "action": "수익, 연동 난도, CS, 정산 중 실제 중요 항목을 확인한다.",
+      "caution": "판매자에게 유리한 기준을 강요하지 않는다.",
+      "source": "MEDDICC · Decision Criteria",
+      "url": "https://meddicc.com/what-is-meddpicc/decision-criteria",
+      "tags": [
+        "딜관리",
+        "제안"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K08",
+      "type": "knowledge",
+      "category": "세일즈 전략",
+      "title": "경쟁은 기존 방식도 포함한다",
+      "summary": "다른 공급사 외에도 자체 개발, 기존 계약 유지, 미도입이 모두 경쟁 대안이다.",
+      "action": "기존 운영을 유지하려는 이유와 전환 비용을 질문한다.",
+      "caution": "경쟁사를 비방하지 않는다.",
+      "source": "MEDDICC · Competition",
+      "url": "https://meddicc.com/what-is-meddpicc/competition",
+      "tags": [
+        "경쟁",
+        "포지셔닝"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K09",
+      "type": "knowledge",
+      "category": "세일즈 전략",
+      "title": "내부 챔피언의 역할",
+      "summary": "제품을 좋아하는 사람과 조직에서 추진할 영향력·동기가 있는 사람은 다르다.",
+      "action": "담당자가 내부 승인자를 설득할 한 장 요약을 준비한다.",
+      "caution": "챔피언의 권한을 확인한다.",
+      "source": "MEDDICC · MEDDPICC",
+      "url": "https://meddicc.com/resources/spiced-sales-methodology-vs-meddpicc-meddicc",
+      "tags": [
+        "챔피언",
+        "이해관계자"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K10",
+      "type": "knowledge",
+      "category": "세일즈 전략",
+      "title": "Discovery는 일회성이 아니다",
+      "summary": "기술·법무·운영 협의에서도 새롭게 나타나는 니즈를 계속 파악한다.",
+      "action": "단계 변경 시 우선 KPI와 일정 변화를 확인한다.",
+      "caution": "이미 확인한 질문을 불필요하게 반복하지 않는다.",
+      "source": "Gong · Discovery Questions",
+      "url": "https://www.gong.io/blog/sales-discovery-questions",
+      "tags": [
+        "디스커버리",
+        "고객이해"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K11",
+      "type": "knowledge",
+      "category": "협상·심리",
+      "title": "BATNA: 협상 결렬 시 대안",
+      "summary": "합의가 불발될 때 취할 수 있는 최선의 실제 대안과 비교해 제안을 평가한다.",
+      "action": "다른 리드, 파일럿 또는 재협의 시점을 검토한 후 조건 한계를 정한다.",
+      "caution": "가짜 대안을 만들지 않는다.",
+      "source": "Harvard PON · BATNA",
+      "url": "https://www.pon.harvard.edu/daily/batna/translate-your-batna-to-the-current-deal/",
+      "tags": [
+        "협상",
+        "리스크"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K12",
+      "type": "knowledge",
+      "category": "협상·심리",
+      "title": "ZOPA: 합의 가능 범위",
+      "summary": "양쪽이 수용할 수 있는 조건이 겹치는 범위를 검토한다.",
+      "action": "수익 배분, 노출, 운영 비용을 별개 변수로 비교한다.",
+      "caution": "상대의 수용 한계는 확인 전 가정이다.",
+      "source": "Harvard PON · ZOPA",
+      "url": "https://www.pon.harvard.edu/daily/business-negotiations/how-to-find-the-zopa-in-business-negotiations/",
+      "tags": [
+        "협상",
+        "조건"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K13",
+      "type": "knowledge",
+      "category": "협상·심리",
+      "title": "앵커링 효과",
+      "summary": "초기 제시 숫자에 이후 판단이 지나치게 영향을 받을 수 있다.",
+      "action": "가격 협의 전에 비교 가능한 기준과 한계를 준비한다.",
+      "caution": "근거 없는 숫자로 상대를 압박하지 않는다.",
+      "source": "Harvard PON · Anchoring",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/what-is-anchoring-in-negotiation/",
+      "tags": [
+        "인지편향",
+        "가격협상"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K14",
+      "type": "knowledge",
+      "category": "협상·심리",
+      "title": "입장과 이해관계 구분",
+      "summary": "표면적인 요구와 그 요구의 배경을 분리하면 새로운 해결책이 보일 수 있다.",
+      "action": "현금성 요구가 개발비인지 단기 실적인지 확인한다.",
+      "caution": "숨은 동기를 단정하지 않는다.",
+      "source": "Harvard PON · Principled Negotiation",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/",
+      "tags": [
+        "협상",
+        "고객이해"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K15",
+      "type": "knowledge",
+      "category": "협상·심리",
+      "title": "객관적 기준에 따른 협의",
+      "summary": "양측이 수용할 수 있는 데이터와 기준은 주관적 주장의 충돌을 줄인다.",
+      "action": "동일 기간, 노출면, 매출 정의로 성과를 비교한다.",
+      "caution": "서로 다른 조건을 명시한다.",
+      "source": "Harvard PON · Principled Negotiation",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/",
+      "tags": [
+        "공정성",
+        "데이터"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K16",
+      "type": "knowledge",
+      "category": "협상·심리",
+      "title": "MESO: 동등한 복수 제안",
+      "summary": "우리에게 비슷한 가치의 여러 옵션을 함께 제시하면 상대 선호를 파악할 수 있다.",
+      "action": "빠른 연동안, 확장형 연동안, 단계적 파일럿안을 비교한다.",
+      "caution": "모든 안이 실제 실행 가능해야 한다.",
+      "source": "Harvard PON · MESO",
+      "url": "https://www.pon.harvard.edu/daily/conflict-resolution/dealing-with-an-uncooperative-counterpart/",
+      "tags": [
+        "협상",
+        "제안"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K17",
+      "type": "knowledge",
+      "category": "협상·심리",
+      "title": "상호성의 원칙",
+      "summary": "먼저 유용한 정보를 제공하면 호의적 교류가 형성될 수 있다.",
+      "action": "공개 벤치마크나 UX 진단을 고객에게 제공한다.",
+      "caution": "호의를 계약 의무로 취급하지 않는다.",
+      "source": "Influence at Work · 설득 원칙",
+      "url": "https://www.influenceatwork.com/7-principles-of-persuasion/",
+      "tags": [
+        "설득",
+        "관계"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K18",
+      "type": "knowledge",
+      "category": "협상·심리",
+      "title": "사회적 증거의 원칙",
+      "summary": "불확실한 상황에서 유사 집단의 사례가 판단 근거가 될 수 있다.",
+      "action": "승인된 동종 업계 사례와 비교 조건을 소개한다.",
+      "caution": "로고와 수치를 무단 사용하지 않는다.",
+      "source": "Influence at Work · 설득 원칙",
+      "url": "https://www.influenceatwork.com/7-principles-of-persuasion/",
+      "tags": [
+        "레퍼런스",
+        "신뢰"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K19",
+      "type": "knowledge",
+      "category": "협상·심리",
+      "title": "일관성과 자기 결정",
+      "summary": "사람은 스스로 명시한 가치와 약속에 부합하는 행동을 선호할 수 있다.",
+      "action": "합의한 목표와 다음 일정을 정리한다.",
+      "caution": "원하지 않는 계약을 압박하지 않는다.",
+      "source": "Influence at Work · 설득 원칙",
+      "url": "https://www.influenceatwork.com/7-principles-of-persuasion/",
+      "tags": [
+        "심리",
+        "합의"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K20",
+      "type": "knowledge",
+      "category": "협상·심리",
+      "title": "권위와 희소성의 윤리적 활용",
+      "summary": "전문성이나 실제 제한된 조건은 결정에 유용한 맥락을 준다.",
+      "action": "공식 사양 확인 또는 실제 프로모션 마감일을 전달한다.",
+      "caution": "가짜 마감·권위를 만들지 않는다.",
+      "source": "Influence at Work · 설득 원칙",
+      "url": "https://www.influenceatwork.com/7-principles-of-persuasion/",
+      "tags": [
+        "설득",
+        "윤리"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K21",
+      "type": "knowledge",
+      "category": "대화·관계",
+      "title": "능동적 경청",
+      "summary": "재진술과 확인 질문을 통해 말의 의미에 대한 이해 차이를 줄인다.",
+      "action": "“기존 결제 매출 유지가 핵심이라는 의미일까요?”라고 확인한다.",
+      "caution": "기계적인 반복이 목표가 아니다.",
+      "source": "Harvard PON · Active Listening",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/listening-skills-for-maximum-success/",
+      "tags": [
+        "경청",
+        "커뮤니케이션"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K22",
+      "type": "knowledge",
+      "category": "대화·관계",
+      "title": "사전 어카운트 리서치",
+      "summary": "최근 변화, 접촉 이력, 경쟁 환경 및 조직 정보를 미리 점검한다.",
+      "action": "앱 기능, 최근 업데이트와 역할을 확인하고 세 가지 가설을 세운다.",
+      "caution": "불확실한 사실은 질문한다.",
+      "source": "Gong · Call Preparation",
+      "url": "https://www.gong.io/files/gong-guide-sales-call-prep-checklist.pdf",
+      "tags": [
+        "리서치",
+        "미팅준비"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K23",
+      "type": "knowledge",
+      "category": "대화·관계",
+      "title": "합의된 미팅 아젠다",
+      "summary": "원하는 결과를 공유해 제한된 시간을 중요 대화에 사용한다.",
+      "action": "현황 이해, 대안 검토, 다음 단계 합의 순서를 제안한다.",
+      "caution": "상대의 새로운 의제를 반영한다.",
+      "source": "Gong · Call Preparation",
+      "url": "https://www.gong.io/files/gong-guide-sales-call-prep-checklist.pdf",
+      "tags": [
+        "미팅",
+        "진행"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K24",
+      "type": "knowledge",
+      "category": "대화·관계",
+      "title": "질문은 대화 속에 배치",
+      "summary": "질문을 몰아붙이기보다 고객 답변에 근거해 후속 질문을 한다.",
+      "action": "기존 수익화 방식을 듣고 만족도와 개선점을 묻는다.",
+      "caution": "심문처럼 느껴지지 않도록 한다.",
+      "source": "Gong · Discovery Questions",
+      "url": "https://www.gong.io/blog/sales-discovery-questions",
+      "tags": [
+        "질문법",
+        "라포"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K25",
+      "type": "knowledge",
+      "category": "대화·관계",
+      "title": "SBI 피드백",
+      "summary": "상황, 관찰 가능한 행동, 영향으로 피드백을 전달한다.",
+      "action": "내부 협업 지연을 구체적인 요청과 일정 영향으로 설명한다.",
+      "caution": "성격 판단이나 비난을 피한다.",
+      "source": "Center for Creative Leadership · SBI",
+      "url": "https://www.ccl.org/articles/leading-effectively-article/closing-the-gap-between-intent-vs-impact-sbii/",
+      "tags": [
+        "피드백",
+        "내부협업"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K26",
+      "type": "knowledge",
+      "category": "대화·관계",
+      "title": "의도와 영향은 다르다",
+      "summary": "SBI에 의도 확인을 더하면 추측한 동기 대신 실제 맥락을 파악할 수 있다.",
+      "action": "“일정이 변경된 배경을 알려주실 수 있을까요?”라고 묻는다.",
+      "caution": "의도를 단정하지 않는다.",
+      "source": "Center for Creative Leadership · SBI",
+      "url": "https://www.ccl.org/articles/leading-effectively-article/closing-the-gap-between-intent-vs-impact-sbii/",
+      "tags": [
+        "갈등관리",
+        "내부협업"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K27",
+      "type": "knowledge",
+      "category": "대화·관계",
+      "title": "질문은 구매 단계에 맞춘다",
+      "summary": "문제 탐색 단계와 제품 비교 단계의 고객에게 필요한 질문은 다르다.",
+      "action": "탐색에는 목표, 검토에는 보안·연동 기준을 확인한다.",
+      "caution": "처음부터 계약 의향만 추궁하지 않는다.",
+      "source": "Gong · Discovery Questions",
+      "url": "https://www.gong.io/blog/sales-discovery-questions",
+      "tags": [
+        "니즈",
+        "미팅"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K28",
+      "type": "knowledge",
+      "category": "대화·관계",
+      "title": "다음 행동 합의",
+      "summary": "누가 무엇을 언제 할지가 명확해야 고객의 진전을 판단할 수 있다.",
+      "action": "전달 자료, 검토 담당, 차기 연락일을 합의한다.",
+      "caution": "일방적 일정 지정을 피한다.",
+      "source": "Gong · Call Preparation",
+      "url": "https://www.gong.io/files/gong-guide-sales-call-prep-checklist.pdf",
+      "tags": [
+        "팔로업",
+        "딜관리"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K29",
+      "type": "knowledge",
+      "category": "대화·관계",
+      "title": "미팅 뒤 자기 점검",
+      "summary": "누락된 질문과 다음에 개선할 행동을 확인해 학습한다.",
+      "action": "미팅 후 3분 동안 답변 공백과 다음 질문을 기록한다.",
+      "caution": "승인된 자료만 활용한다.",
+      "source": "Gong · Post-call Reflection",
+      "url": "https://www.gong.io/files/gong-guide-50-essential-ask-anything-prompts-for-sales-reps.pdf",
+      "tags": [
+        "코칭",
+        "미팅"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K30",
+      "type": "knowledge",
+      "category": "대화·관계",
+      "title": "유사성과 상대 존중",
+      "summary": "공통 관심사와 협력적 관계는 대화를 편하게 만들 수 있다.",
+      "action": "공통 업계 관심사를 활용하되 업무적 목적을 유지한다.",
+      "caution": "친분을 거래 압박 수단으로 삼지 않는다.",
+      "source": "Influence at Work · 설득 원칙",
+      "url": "https://www.influenceatwork.com/7-principles-of-persuasion/",
+      "tags": [
+        "라포",
+        "신뢰"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K31",
+      "type": "knowledge",
+      "category": "KPI·파이프라인",
+      "title": "Stage exit criteria",
+      "summary": "단계 진입·종료 조건을 객관적인 고객 행동으로 정의한다.",
+      "action": "조건 검토를 시작한 고객만 Negotiating으로 표시한다.",
+      "caution": "판매자 활동과 실제 진전을 혼동하지 않는다.",
+      "source": "HubSpot · Pipeline Stages",
+      "url": "https://blog.hubspot.com/sales/sales-pipeline-stages-visual-guide",
+      "tags": [
+        "파이프라인",
+        "예측"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K32",
+      "type": "knowledge",
+      "category": "KPI·파이프라인",
+      "title": "단계별 전환율",
+      "summary": "같은 기간·집단에서 직전 단계에서 다음으로 이동한 비율을 계산한다.",
+      "action": "접촉→회신→미팅→협의→계약 전환을 추적한다.",
+      "caution": "적은 표본을 과해석하지 않는다.",
+      "source": "HubSpot · Sales Process Measurement",
+      "url": "https://blog.hubspot.com/sales/how-to-measure-your-sales-process",
+      "tags": [
+        "KPI",
+        "전환"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K33",
+      "type": "knowledge",
+      "category": "KPI·파이프라인",
+      "title": "Win rate",
+      "summary": "완료된 승리·패배 딜 중 승리 비중으로 수주 성과를 살핀다.",
+      "action": "동일한 업종 또는 유입 경로별 수주율을 비교한다.",
+      "caution": "미결 딜을 분모에 섞지 않는다.",
+      "source": "HubSpot · Pipeline Management",
+      "url": "https://blog.hubspot.com/sales/sales-pipeline-management",
+      "tags": [
+        "수주",
+        "전환"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K34",
+      "type": "knowledge",
+      "category": "KPI·파이프라인",
+      "title": "Sales velocity",
+      "summary": "적격 기회 수 × 평균 딜 가치 × 승률 ÷ 평균 영업 기간으로 속도를 진단한다.",
+      "action": "기회 수, 수주율, 딜 규모, 기간 중 병목을 구분한다.",
+      "caution": "기간 정의를 통일한다.",
+      "source": "HubSpot · Sales Velocity",
+      "url": "https://blog.hubspot.com/sales/sales-velocity",
+      "tags": [
+        "예측",
+        "생산성"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K35",
+      "type": "knowledge",
+      "category": "KPI·파이프라인",
+      "title": "Days in stage",
+      "summary": "단계 체류 기간은 지연된 기회와 병목을 찾는 진단 지표다.",
+      "action": "법무 검토 기간이 늘어난 이유를 확인한다.",
+      "caution": "장기 검토와 실제 이탈은 다르다.",
+      "source": "HubSpot · Pipeline Management",
+      "url": "https://blog.hubspot.com/sales/sales-pipeline-management",
+      "tags": [
+        "병목",
+        "딜관리"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K36",
+      "type": "knowledge",
+      "category": "KPI·파이프라인",
+      "title": "Stalled와 Aging 딜",
+      "summary": "활동이나 진전이 멈춘 딜과 기간이 길어진 딜을 분리한다.",
+      "action": "최근 활동일과 단계 체류일 모두 추적한다.",
+      "caution": "최근 연락이 곧 구매 진전은 아니다.",
+      "source": "HubSpot · Pipeline Visibility",
+      "url": "https://blog.hubspot.com/sales/sales-pipeline-visibility",
+      "tags": [
+        "파이프라인",
+        "팔로업"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K37",
+      "type": "knowledge",
+      "category": "KPI·파이프라인",
+      "title": "Forecast coverage",
+      "summary": "특정 기간 목표에 비해 얼마나 많은 기회 가치가 확보됐는지 추적한다.",
+      "action": "예상 출시 후 실현 매출과 계약 가치를 분리한다.",
+      "caution": "목표와 예측 기간을 맞춘다.",
+      "source": "HubSpot · Pipeline Visibility",
+      "url": "https://blog.hubspot.com/sales/sales-pipeline-visibility",
+      "tags": [
+        "매출",
+        "예측"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K38",
+      "type": "knowledge",
+      "category": "KPI·파이프라인",
+      "title": "가중 파이프라인",
+      "summary": "딜 가치에 단계 또는 개별 성공 확률을 곱해 전망을 만든다.",
+      "action": "예상 수익에 경험적 수주확률을 적용한다.",
+      "caution": "실제 전환율로 보정한다.",
+      "source": "HubSpot · Pipeline Management",
+      "url": "https://blog.hubspot.com/sales/sales-pipeline-management",
+      "tags": [
+        "매출",
+        "딜관리"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K39",
+      "type": "knowledge",
+      "category": "KPI·파이프라인",
+      "title": "평균 딜 가치",
+      "summary": "기회 수 외에 계약당 가치라는 성장 레버를 분석할 수 있다.",
+      "action": "파트너 수익 규모를 업종·지역별 비교한다.",
+      "caution": "극단값과 가치의 정의를 확인한다.",
+      "source": "HubSpot · Pipeline Management",
+      "url": "https://blog.hubspot.com/sales/sales-pipeline-management",
+      "tags": [
+        "매출",
+        "KPI"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K40",
+      "type": "knowledge",
+      "category": "KPI·파이프라인",
+      "title": "선행·후행 지표",
+      "summary": "접촉·미팅 같은 활동과 계약·매출 같은 결과를 함께 평가한다.",
+      "action": "회신율, 미팅 전환율 및 온보딩 완료율을 추적한다.",
+      "caution": "활동량만으로 성과를 보장하지 않는다.",
+      "source": "HubSpot · Sales Process Measurement",
+      "url": "https://blog.hubspot.com/sales/how-to-measure-your-sales-process",
+      "tags": [
+        "성과관리",
+        "KPI"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K41",
+      "type": "knowledge",
+      "category": "AI·앱수익화",
+      "title": "에이전트와 챗봇의 차이",
+      "summary": "에이전트는 목표에 따라 도구를 활용하며 여러 단계 업무를 처리할 수 있다.",
+      "action": "뉴스 검색→중복 확인→요약→출처 등록을 자동화한다.",
+      "caution": "접근 권한과 종료 조건을 설정한다.",
+      "source": "OpenAI · AI Agents Guide",
+      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+      "tags": [
+        "AI",
+        "자동화"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K42",
+      "type": "knowledge",
+      "category": "AI·앱수익화",
+      "title": "작은 단계로 분해하는 자동화",
+      "summary": "명확한 입력과 출력으로 업무를 나누면 오류 원인을 확인하기 쉽다.",
+      "action": "후보 발굴, 검증, 분류, 제안 작성에 각 체크 조건을 둔다.",
+      "caution": "검증 없이 자동 발송하지 않는다.",
+      "source": "OpenAI · AI Agents Guide",
+      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+      "tags": [
+        "자동화",
+        "워크플로"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K43",
+      "type": "knowledge",
+      "category": "AI·앱수익화",
+      "title": "에이전트의 안전장치",
+      "summary": "도구와 데이터 접근 범위를 정하고 위험한 단계에 인간 검토를 둔다.",
+      "action": "계약·개인정보·고객 메일은 승인 단계를 둔다.",
+      "caution": "권한 보유가 사용 허가와 동일하지는 않다.",
+      "source": "OpenAI · AI Agents Guide",
+      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+      "tags": [
+        "AI",
+        "거버넌스"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K44",
+      "type": "knowledge",
+      "category": "AI·앱수익화",
+      "title": "미팅 준비 에이전트",
+      "summary": "반복적인 자료 수집과 브리프 초안 작성은 자동화하기 좋은 업무다.",
+      "action": "승인된 캘린더와 자료로 현황·질문을 작성한다.",
+      "caution": "자료 접근 권한과 출처를 확인한다.",
+      "source": "OpenAI · Sales Meeting Prep",
+      "url": "https://developers.openai.com/cookbook/articles/chatgpt-agents-sales-meeting-prep",
+      "tags": [
+        "AI",
+        "미팅준비"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K45",
+      "type": "knowledge",
+      "category": "AI·앱수익화",
+      "title": "보상형 광고의 선택권",
+      "summary": "사용자가 보상에 동의해 자발적으로 광고 참여를 선택하는 구조다.",
+      "action": "무료 충전 동선을 결제 동선과 명확히 구분한다.",
+      "caution": "보상형 광고와 오퍼월은 동일 형식이 아니다.",
+      "source": "Google AdMob · 보상형 광고",
+      "url": "https://support.google.com/admob/answer/7372450?hl=ko",
+      "tags": [
+        "리워드",
+        "UX"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K46",
+      "type": "knowledge",
+      "category": "AI·앱수익화",
+      "title": "SSV: 서버 검증",
+      "summary": "서버 측 보상 검증은 클라이언트 위조 위험을 낮추는 추가 수단이다.",
+      "action": "중복 지급 방지와 검증 실패 절차를 확인한다.",
+      "caution": "제품별 공식 콜백 사양을 검토한다.",
+      "source": "Google AdMob · Server Verification",
+      "url": "https://developers.google.com/admob/android/next-gen/ssv",
+      "tags": [
+        "연동",
+        "부정방지"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K47",
+      "type": "knowledge",
+      "category": "AI·앱수익화",
+      "title": "프라이버시 중심 어트리뷰션",
+      "summary": "AdAttributionKit은 개인정보 보호를 고려한 광고 성과 측정 기능을 제공한다.",
+      "action": "iOS 성과 귀속과 보고 지연 여부를 확인한다.",
+      "caution": "모든 오퍼월 방식이 동일하다고 가정하지 않는다.",
+      "source": "Apple · Ad Attribution",
+      "url": "https://developer.apple.com/app-store/ad-attribution/",
+      "tags": [
+        "어트리뷰션",
+        "iOS"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K48",
+      "type": "knowledge",
+      "category": "AI·앱수익화",
+      "title": "CPI와 리텐션",
+      "summary": "낮은 설치 단가만으로 장기 유저 가치가 높다고 판단할 수 없다.",
+      "action": "설치비용과 D7·D30 잔존율을 함께 비교한다.",
+      "caution": "유입 집단과 관측 기준을 맞춘다.",
+      "source": "AppsFlyer · Metric Definitions",
+      "url": "https://www.appsflyer.com/benchmarks/metric-definitions/",
+      "tags": [
+        "UA",
+        "리텐션"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K49",
+      "type": "knowledge",
+      "category": "AI·앱수익화",
+      "title": "ROAS와 리텐션의 차이",
+      "summary": "광고비 대비 수입과 사용자 잔존은 다른 성과 차원이다.",
+      "action": "시간 경과에 따른 잔존과 광고 지출 대비 결과를 함께 검토한다.",
+      "caution": "기간·매출 정의를 명시한다.",
+      "source": "AppsFlyer · Retention vs ROAS",
+      "url": "https://www.appsflyer.com/metrics-comparison/retention-rate-vs-roas/",
+      "tags": [
+        "UA",
+        "ROAS"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "K50",
+      "type": "knowledge",
+      "category": "AI·앱수익화",
+      "title": "CPI와 LTV 관계",
+      "summary": "유저 생애가치와 설치 비용을 비교하면 장기 획득 효율을 볼 수 있다.",
+      "action": "광고주가 중시하는 장기 가치 지표를 질문한다.",
+      "caution": "예측 LTV와 실측을 구분한다.",
+      "source": "AppsFlyer · CPI vs LTV",
+      "url": "https://www.appsflyer.com/metrics-comparison/cpi-vs-ltv/",
+      "tags": [
+        "UA",
+        "LTV"
+      ],
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "P01",
+      "type": "playbook",
+      "category": "세일즈 전략",
+      "title": "리드 우선순위 4축 스코어카드",
+      "summary": "앱 규모·수익화 적합성·도입 가능성·접근성을 각각 1~5로 평가한다.",
+      "action": "상위군에 맞춤 제안, 중간군에 템플릿+리서치, 하위군에 관찰 시간을 배정한다.",
+      "caution": "실제 수주·매출로 가중치를 보정한다.",
+      "source": "Gong · Call Preparation",
+      "url": "https://www.gong.io/files/gong-guide-sales-call-prep-checklist.pdf",
+      "tags": [
+        "리드발굴",
+        "우선순위"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P02",
+      "type": "playbook",
+      "category": "세일즈 전략",
+      "title": "앱의 재화 경제 지도",
+      "summary": "재화 획득·사용 흐름을 분석해 수익화 접점을 찾는다.",
+      "action": "포인트 획득→사용처→무료 충전 흐름을 제안서 한 장으로 만든다.",
+      "caution": "실제 정책과 UX를 확인한다.",
+      "source": "Google AdMob · 보상형 광고",
+      "url": "https://support.google.com/admob/answer/7372450?hl=ko",
+      "tags": [
+        "오퍼월",
+        "UX"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P03",
+      "type": "playbook",
+      "category": "세일즈 전략",
+      "title": "고객별 한 문장 가치 가설",
+      "summary": "같은 기능도 업종마다 다른 고객 문제를 해결할 수 있다.",
+      "action": "웹툰은 콘텐츠 접근, OTT는 유료 구매 보완, 팬덤은 참여 확대를 가설로 설정한다.",
+      "caution": "검증 전 효과를 단정하지 않는다.",
+      "source": "Huthwaite International · SPIN",
+      "url": "https://www.huthwaiteinternational.com/spin-methodology",
+      "tags": [
+        "개인화",
+        "피칭"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P04",
+      "type": "playbook",
+      "category": "세일즈 전략",
+      "title": "신규 리드 시그널 모니터",
+      "summary": "기능 출시, 채용, 투자, 국가 진출, 포인트 개편에 주목한다.",
+      "action": "매주 공개 이벤트 20개를 확인하고 적합 계정을 선별한다.",
+      "caution": "뉴스와 실제 구매 가능성을 구분한다.",
+      "source": "Gong · Call Preparation",
+      "url": "https://www.gong.io/files/gong-guide-sales-call-prep-checklist.pdf",
+      "tags": [
+        "리드발굴",
+        "시장정보"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P05",
+      "type": "playbook",
+      "category": "세일즈 전략",
+      "title": "기존 상품과 병행 운영 제안",
+      "summary": "기존 서비스 교체 대신 다른 사용자 집단·위치를 대상으로 보완을 검토한다.",
+      "action": "라이트 미션과 긴 게임 미션의 가설을 UX 시안으로 나눈다.",
+      "caution": "이용자 중복과 매출 순증을 실험으로 판단한다.",
+      "source": "MEDDICC · Competition",
+      "url": "https://meddicc.com/what-is-meddpicc/competition",
+      "tags": [
+        "포지셔닝",
+        "오퍼월"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P06",
+      "type": "playbook",
+      "category": "세일즈 전략",
+      "title": "작은 파일럿으로 진입",
+      "summary": "전체 도입 부담을 작은 검증 단위로 낮춘다.",
+      "action": "대상, 위치, 기간, KPI, 중단 조건을 사전에 합의한다.",
+      "caution": "성과나 일정 보장을 임의로 하지 않는다.",
+      "source": "MEDDICC · Decision Criteria",
+      "url": "https://meddicc.com/what-is-meddpicc/decision-criteria",
+      "tags": [
+        "파일럿",
+        "딜전략"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P07",
+      "type": "playbook",
+      "category": "세일즈 전략",
+      "title": "사내 전달용 원페이저",
+      "summary": "담당자가 내부 이해관계자에게 도입 가치를 설명하도록 돕는다.",
+      "action": "사업 효과, 수익 범위, 리스크 대책, 실행 절차를 한 줄씩 요약한다.",
+      "caution": "공개하거나 공유 승인된 수치만 사용한다.",
+      "source": "MEDDICC · MEDDPICC",
+      "url": "https://meddicc.com/resources/spiced-sales-methodology-vs-meddpicc-meddicc",
+      "tags": [
+        "챔피언",
+        "제안서"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P08",
+      "type": "playbook",
+      "category": "세일즈 전략",
+      "title": "거절 이유 로그",
+      "summary": "거절·보류 이유를 별개 유형으로 분리하고 고객 발언을 구분한다.",
+      "action": "개발 일정, 기존 계약, CS, 구독 잠식, 낮은 수익 등으로 태깅한다.",
+      "caution": "가설과 고객 발언을 분리한다.",
+      "source": "Gong · Post-call Reflection",
+      "url": "https://www.gong.io/files/gong-guide-50-essential-ask-anything-prompts-for-sales-reps.pdf",
+      "tags": [
+        "반대처리",
+        "학습"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P09",
+      "type": "playbook",
+      "category": "세일즈 전략",
+      "title": "이해관계자 지도",
+      "summary": "사업·개발·법무·정산·경영진의 관심 사항을 구분한다.",
+      "action": "역할별 필요한 자료와 확인 상태를 정리한다.",
+      "caution": "승인된 업무 채널만 활용한다.",
+      "source": "MEDDICC · Economic Buyer",
+      "url": "https://meddicc.com/what-is-meddpicc/economic-buyer",
+      "tags": [
+        "계정전략",
+        "이해관계자"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P10",
+      "type": "playbook",
+      "category": "세일즈 전략",
+      "title": "보류 리드 재접촉 트리거",
+      "summary": "보류 이유에 따라 다시 검토할 조건을 사전 정의한다.",
+      "action": "개발 일정은 다음 분기, 정책 우려는 사양 업데이트 후 재확인한다.",
+      "caution": "연락 거부는 존중한다.",
+      "source": "MEDDICC · Competition",
+      "url": "https://meddicc.com/what-is-meddpicc/competition",
+      "tags": [
+        "팔로업",
+        "리드관리"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P11",
+      "type": "playbook",
+      "category": "협상·심리",
+      "title": "협상 전 5분 BATNA 시트",
+      "summary": "목표, 수용 한계, 대안, 승인권자, 공개 가능 조건을 미리 기록한다.",
+      "action": "조건 협의 전에 내부 정책과 대조한다.",
+      "caution": "가짜 대안·미승인 조건을 제시하지 않는다.",
+      "source": "Harvard PON · BATNA",
+      "url": "https://www.pon.harvard.edu/daily/batna/translate-your-batna-to-the-current-deal/",
+      "tags": [
+        "가격협상",
+        "체크리스트"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P12",
+      "type": "playbook",
+      "category": "협상·심리",
+      "title": "양보를 조건과 묶는 실험",
+      "summary": "일방적 변경보다 서로 교환할 수 있는 조건을 탐색한다.",
+      "action": "일정 조정이 가능하면 검토 리소스와 오픈 목표를 함께 논의한다.",
+      "caution": "사전에 승인하고 압박은 피한다.",
+      "source": "Harvard PON · Principled Negotiation",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/",
+      "tags": [
+        "협상",
+        "딜디자인"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P13",
+      "type": "playbook",
+      "category": "협상·심리",
+      "title": "단가 요청의 배경 확인",
+      "summary": "수치 요청의 뒤에 어떤 의사결정 기준이 있는지 확인한다.",
+      "action": "“기존 운영 수익인가요, 초기 투자 회수 기준인가요?”라고 묻는다.",
+      "caution": "동기를 단정하지 않는다.",
+      "source": "Harvard PON · Principled Negotiation",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/",
+      "tags": [
+        "가격",
+        "질문법"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P14",
+      "type": "playbook",
+      "category": "협상·심리",
+      "title": "3가지 옵션 카드",
+      "summary": "다른 강점을 가진 현실적 제안안을 비교한다.",
+      "action": "빠른 웹뷰형, 네이티브형, 단계적 파일럿형을 비용·운영 차이로 설명한다.",
+      "caution": "실제 구현 가능하고 승인된 안만 제시한다.",
+      "source": "Harvard PON · MESO",
+      "url": "https://www.pon.harvard.edu/daily/conflict-resolution/dealing-with-an-uncooperative-counterpart/",
+      "tags": [
+        "옵션제안",
+        "연동"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P15",
+      "type": "playbook",
+      "category": "협상·심리",
+      "title": "공동 비교표",
+      "summary": "협상 전에 서로 납득할 비교 기준을 만든다.",
+      "action": "동일 위치, 기간, 매체 지급액, 운영 인력 기준으로 표를 작성한다.",
+      "caution": "공백은 미확인으로 표시한다.",
+      "source": "Harvard PON · Principled Negotiation",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/principled-negotiation-focus-interests-create-value/",
+      "tags": [
+        "근거",
+        "비교"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P16",
+      "type": "playbook",
+      "category": "협상·심리",
+      "title": "단가 대비 총비용",
+      "summary": "수익 조건 외에 개발·CS·정산·유지 비용까지 고려한다.",
+      "action": "고객 수익과 필요한 운영 시간을 시나리오별 비교한다.",
+      "caution": "정량 근거 없는 비용은 추정 표시한다.",
+      "source": "MEDDICC · Decision Criteria",
+      "url": "https://meddicc.com/what-is-meddpicc/decision-criteria",
+      "tags": [
+        "TCO",
+        "가치제안"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P17",
+      "type": "playbook",
+      "category": "협상·심리",
+      "title": "실제 마감만 안내하기",
+      "summary": "공급 제약이나 신청 마감이 있을 때만 제한 조건을 전달한다.",
+      "action": "실제 신청일과 다음 프로모션 일정을 명확히 구분한다.",
+      "caution": "가짜 희소성을 만들지 않는다.",
+      "source": "Influence at Work · 설득 원칙",
+      "url": "https://www.influenceatwork.com/7-principles-of-persuasion/",
+      "tags": [
+        "설득윤리",
+        "프로모션"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P18",
+      "type": "playbook",
+      "category": "협상·심리",
+      "title": "레퍼런스 매칭 매트릭스",
+      "summary": "고객 특성과 유사한 성과 사례를 선별한다.",
+      "action": "재화 구조, 앱 규모, 국가, 장르, 노출 위치로 정렬한다.",
+      "caution": "비교 조건과 표본 한계를 제시한다.",
+      "source": "Influence at Work · 설득 원칙",
+      "url": "https://www.influenceatwork.com/7-principles-of-persuasion/",
+      "tags": [
+        "레퍼런스",
+        "피칭"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P19",
+      "type": "playbook",
+      "category": "협상·심리",
+      "title": "이해 확인 미러링",
+      "summary": "우려한 내용을 우리 언어로 다시 정리해 동의를 구한다.",
+      "action": "“개발보다 결제 매출 영향이 더 큰 우려군요”라고 확인한다.",
+      "caution": "감정을 조작하는 수단이 아니다.",
+      "source": "Harvard PON · Active Listening",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/listening-skills-for-maximum-success/",
+      "tags": [
+        "경청",
+        "반대처리"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P20",
+      "type": "playbook",
+      "category": "협상·심리",
+      "title": "무합의 기준 만들기",
+      "summary": "운영 원칙과 고객 요구가 맞지 않으면 종료할 조건을 명확히 한다.",
+      "action": "미승인 독점·리스크 요구는 거절하고 재협의 조건을 남긴다.",
+      "caution": "권한과 대안을 사전 확인한다.",
+      "source": "Harvard PON · ZOPA",
+      "url": "https://www.pon.harvard.edu/daily/business-negotiations/how-to-find-the-zopa-in-business-negotiations/",
+      "tags": [
+        "리스크",
+        "협상"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P21",
+      "type": "playbook",
+      "category": "대화·관계",
+      "title": "첫 메일·팔로업 역할 분리",
+      "summary": "첫 메일의 목적은 짧고 명확한 제안, 후속 연락은 맞춤 맥락 추가다.",
+      "action": "재화 사용 지점을 조사해 개인화된 한 줄과 관련 시안을 덧붙인다.",
+      "caution": "수신 거부와 연락 빈도를 고려한다.",
+      "source": "Gong · Call Preparation",
+      "url": "https://www.gong.io/files/gong-guide-sales-call-prep-checklist.pdf",
+      "tags": [
+        "아웃바운드",
+        "개인화"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P22",
+      "type": "playbook",
+      "category": "대화·관계",
+      "title": "20분 미팅 시간 배분",
+      "summary": "설명보다 고객의 현황과 상호 합의에 시간을 배정한다.",
+      "action": "5분 현황, 8분 니즈, 5분 제안, 2분 다음 단계로 시작한다.",
+      "caution": "고객 질문에 따라 유연하게 진행한다.",
+      "source": "Gong · Discovery Questions",
+      "url": "https://www.gong.io/blog/sales-discovery-questions",
+      "tags": [
+        "미팅",
+        "질문법"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P23",
+      "type": "playbook",
+      "category": "대화·관계",
+      "title": "허락 기반 콜드콜 오프닝",
+      "summary": "통화 가능 여부를 확인하고 가치 가설을 짧게 제시한다.",
+      "action": "“앱 수익화에 대해 짧게 제안드리고 싶은데 지금 괜찮으실까요?”라고 시작한다.",
+      "caution": "거절 시 예의를 지켜 종료한다.",
+      "source": "Harvard PON · Active Listening",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/listening-skills-for-maximum-success/",
+      "tags": [
+        "콜드콜",
+        "아웃바운드"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P24",
+      "type": "playbook",
+      "category": "대화·관계",
+      "title": "미팅 전 3가설 메모",
+      "summary": "고객 목표, 장벽, 필요한 근거를 세 가지 가설로 준비한다.",
+      "action": "구독 앱에는 결제 영향, 잉여 이용자 수익, 기술 리소스를 검증한다.",
+      "caution": "가설은 사실과 구분한다.",
+      "source": "Gong · Call Preparation",
+      "url": "https://www.gong.io/files/gong-guide-sales-call-prep-checklist.pdf",
+      "tags": [
+        "미팅준비",
+        "가설"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P25",
+      "type": "playbook",
+      "category": "대화·관계",
+      "title": "반대 의견 응대 4단계",
+      "summary": "경청→요약 확인→근거 제시→남은 우려 질문 구조를 시도한다.",
+      "action": "수익 잠식 우려라면 파일럿 설계부터 협의한다.",
+      "caution": "미검증 효과를 확정적으로 말하지 않는다.",
+      "source": "Harvard PON · Active Listening",
+      "url": "https://www.pon.harvard.edu/daily/negotiation-skills-daily/listening-skills-for-maximum-success/",
+      "tags": [
+        "반대처리",
+        "대화"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P26",
+      "type": "playbook",
+      "category": "대화·관계",
+      "title": "내부 협업 의뢰 포맷",
+      "summary": "배경, 필요한 결정, 데이터 범위, 기한, 사용 목적을 명시한다.",
+      "action": "성과 사례 요청 시 대상 업종과 지표 정의를 함께 전달한다.",
+      "caution": "기밀은 최소 범위에서만 공유한다.",
+      "source": "Center for Creative Leadership · SBI",
+      "url": "https://www.ccl.org/articles/leading-effectively-article/closing-the-gap-between-intent-vs-impact-sbii/",
+      "tags": [
+        "내부협업",
+        "요청"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P27",
+      "type": "playbook",
+      "category": "대화·관계",
+      "title": "미팅 리캡 3줄",
+      "summary": "우선순위, 합의 사항, 담당·기한을 간결하게 기록한다.",
+      "action": "고객 리캡과 내부 추정·리스크 메모를 분리한다.",
+      "caution": "합의 안 된 약속을 기록하지 않는다.",
+      "source": "Gong · Call Preparation",
+      "url": "https://www.gong.io/files/gong-guide-sales-call-prep-checklist.pdf",
+      "tags": [
+        "팔로업",
+        "미팅"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P28",
+      "type": "playbook",
+      "category": "대화·관계",
+      "title": "업무 장애 대응 메시지",
+      "summary": "상황, 관찰된 영향, 해결 요청으로 메시지를 구조화한다.",
+      "action": "“사양이 미확인되어 테스트 일정 확정이 어렵습니다. 담당 확인 부탁드립니다.”로 작성한다.",
+      "caution": "관찰 사실만 기재한다.",
+      "source": "Center for Creative Leadership · SBI",
+      "url": "https://www.ccl.org/articles/leading-effectively-article/closing-the-gap-between-intent-vs-impact-sbii/",
+      "tags": [
+        "갈등관리",
+        "협업"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P29",
+      "type": "playbook",
+      "category": "대화·관계",
+      "title": "다국어 커뮤니케이션 체크",
+      "summary": "숫자, 단위, 날짜, 담당자, 계약 용어의 의미를 언어별로 맞춘다.",
+      "action": "한·일·영 용어집을 관리한다.",
+      "caution": "번역이 법적 원본을 대체하지 않는다는 점에 유의한다.",
+      "source": "Gong · Call Preparation",
+      "url": "https://www.gong.io/files/gong-guide-sales-call-prep-checklist.pdf",
+      "tags": [
+        "글로벌세일즈",
+        "번역"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P30",
+      "type": "playbook",
+      "category": "대화·관계",
+      "title": "주간 대화 회고 루틴",
+      "summary": "대표 대화 3건의 잘된 질문과 놓친 답, 개선 행동을 노트에 남긴다.",
+      "action": "성공·실패·진행 중 사례를 하나씩 선택한다.",
+      "caution": "자료 접근과 녹취 동의 범위를 지킨다.",
+      "source": "Gong · Post-call Reflection",
+      "url": "https://www.gong.io/files/gong-guide-50-essential-ask-anything-prompts-for-sales-reps.pdf",
+      "tags": [
+        "코칭",
+        "회고"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P31",
+      "type": "playbook",
+      "category": "KPI·파이프라인",
+      "title": "월 목표 역산 모델",
+      "summary": "목표 매출부터 예상 오픈 수, 계약, 미팅, 접촉 수를 역산한다.",
+      "action": "과거 전환율로 필요한 활동량의 범위를 계산한다.",
+      "caution": "기존 매출·신규 기여를 구분한다.",
+      "source": "HubSpot · Sales Velocity",
+      "url": "https://blog.hubspot.com/sales/sales-velocity",
+      "tags": [
+        "KPI",
+        "목표설계"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P32",
+      "type": "playbook",
+      "category": "KPI·파이프라인",
+      "title": "리드 소스별 기대가치",
+      "summary": "채널별 회신, 미팅, 수주, 기여 매출을 비교해 시간을 배분한다.",
+      "action": "이메일, 소개, 행사, 전문 네트워크, 유선을 같은 기간 비교한다.",
+      "caution": "네트워크 의존 효과와 자체 발굴을 구분한다.",
+      "source": "HubSpot · Sales Process Measurement",
+      "url": "https://blog.hubspot.com/sales/how-to-measure-your-sales-process",
+      "tags": [
+        "리드발굴",
+        "분석"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P33",
+      "type": "playbook",
+      "category": "KPI·파이프라인",
+      "title": "매출 예측 3시나리오",
+      "summary": "보수, 기준, 상향 가정을 개별 명시한다.",
+      "action": "DAU·진입률·활성 이용자당 매출을 별도 조절한다.",
+      "caution": "보장이 아닌 시뮬레이션으로 표시한다.",
+      "source": "HubSpot · Pipeline Visibility",
+      "url": "https://blog.hubspot.com/sales/sales-pipeline-visibility",
+      "tags": [
+        "예측",
+        "시뮬레이션"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P34",
+      "type": "playbook",
+      "category": "KPI·파이프라인",
+      "title": "예측 대비 실제 오차 회고",
+      "summary": "유저 수, 노출, 클릭, 전환, 단가, 일정으로 차이 원인을 분해한다.",
+      "action": "주요 차이 원인을 다음 예측의 기본 가정에 반영한다.",
+      "caution": "작은 표본으로 일반화하지 않는다.",
+      "source": "HubSpot · Sales Process Measurement",
+      "url": "https://blog.hubspot.com/sales/how-to-measure-your-sales-process",
+      "tags": [
+        "예측",
+        "성과분석"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P35",
+      "type": "playbook",
+      "category": "KPI·파이프라인",
+      "title": "주간 파이프라인 상태 카드",
+      "summary": "최신 진전, 병목, 다음 행동, 담당, 기한을 한 줄로 정리한다.",
+      "action": "주간 변화만 빠르게 볼 수 있는 리뷰를 운영한다.",
+      "caution": "변화 없음도 정확히 표시한다.",
+      "source": "HubSpot · Pipeline Management",
+      "url": "https://blog.hubspot.com/sales/sales-pipeline-management",
+      "tags": [
+        "딜관리",
+        "리포트"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P36",
+      "type": "playbook",
+      "category": "KPI·파이프라인",
+      "title": "정체 딜 재분류",
+      "summary": "진전 없는 딜은 재접촉 후 명확한 조건에 따라 보류 처리한다.",
+      "action": "고객 반응, 검토 일정, 준비 단계에 기반해 판단한다.",
+      "caution": "일괄 종료로 유망 기회를 잃지 않도록 한다.",
+      "source": "HubSpot · Pipeline Visibility",
+      "url": "https://blog.hubspot.com/sales/sales-pipeline-visibility",
+      "tags": [
+        "파이프라인",
+        "팔로업"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P37",
+      "type": "playbook",
+      "category": "KPI·파이프라인",
+      "title": "회신율 중심 아웃바운드 진단",
+      "summary": "발송량뿐 아니라 발송→회신→미팅→협의의 병목을 확인한다.",
+      "action": "업종·개인화 수준별 변화를 비교한다.",
+      "caution": "부정적 반응도 함께 기록한다.",
+      "source": "HubSpot · Sales Process Measurement",
+      "url": "https://blog.hubspot.com/sales/how-to-measure-your-sales-process",
+      "tags": [
+        "아웃바운드",
+        "KPI"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P38",
+      "type": "playbook",
+      "category": "KPI·파이프라인",
+      "title": "계약·런칭 이중 파이프라인",
+      "summary": "계약 이후에 연동 병목이 생길 수 있으므로 운영 시작을 별도 추적한다.",
+      "action": "기술·법무·QA·오픈 단계별 담당과 일정을 표시한다.",
+      "caution": "예측은 실제 오픈 가능 시점에 기반한다.",
+      "source": "HubSpot · Pipeline Stages",
+      "url": "https://blog.hubspot.com/sales/sales-pipeline-stages-visual-guide",
+      "tags": [
+        "온보딩",
+        "매출"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P39",
+      "type": "playbook",
+      "category": "KPI·파이프라인",
+      "title": "추가 수익 검증 실험",
+      "summary": "전체 매출과 도입의 순효과를 보기 위해 비교 집단을 사전 정의한다.",
+      "action": "IAP, 오퍼월 수익, 유저 경험 지표를 함께 측정한다.",
+      "caution": "시즌성과 선택 편향을 고려한다.",
+      "source": "AppsFlyer · Metric Definitions",
+      "url": "https://www.appsflyer.com/benchmarks/metric-definitions/",
+      "tags": [
+        "AB테스트",
+        "수익화"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P40",
+      "type": "playbook",
+      "category": "KPI·파이프라인",
+      "title": "단가와 수익의 분해 모델",
+      "summary": "총단가가 높아도 참여, 완료율, 노출에 따라 전체 수익이 달라진다.",
+      "action": "유입→클릭→설치→미션→지급액의 구간을 각각 비교한다.",
+      "caution": "미션별 단가와 총단가를 혼용하지 않는다.",
+      "source": "AppsFlyer · Metric Definitions",
+      "url": "https://www.appsflyer.com/benchmarks/metric-definitions/",
+      "tags": [
+        "퍼널",
+        "오퍼월"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P41",
+      "type": "playbook",
+      "category": "AI·앱수익화",
+      "title": "산업 뉴스 스카우트",
+      "summary": "KR·JP·US 광고·앱·B2B 주요 뉴스를 에이전트로 선별한다.",
+      "action": "원문, 날짜, 사실 요약, 영업 적용, 검증 상태를 저장한다.",
+      "caution": "기사 복제 대신 독자적 요약을 작성한다.",
+      "source": "OpenAI · AI Agents Guide",
+      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+      "tags": [
+        "AI",
+        "산업뉴스"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P42",
+      "type": "playbook",
+      "category": "AI·앱수익화",
+      "title": "미팅 브리프 자동 생성",
+      "summary": "고객 앱, 매출 모델, 최근 공개 뉴스, 경쟁, 질문을 브리프로 구조화한다.",
+      "action": "공개 정보와 승인된 내부 기록을 분리한다.",
+      "caution": "고객 자료를 승인되지 않은 서비스에 보내지 않는다.",
+      "source": "OpenAI · Sales Meeting Prep",
+      "url": "https://developers.openai.com/cookbook/articles/chatgpt-agents-sales-meeting-prep",
+      "tags": [
+        "AI",
+        "미팅준비"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P43",
+      "type": "playbook",
+      "category": "AI·앱수익화",
+      "title": "원문 링크 검증 파이프라인",
+      "summary": "원문의 접근성·날짜·권위·중복을 점검하는 단계가 필요하다.",
+      "action": "단일 기업 발표는 발표 주체의 주장으로 표시한다.",
+      "caution": "링크나 수치를 생성하지 않는다.",
+      "source": "OpenAI · AI Agents Guide",
+      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+      "tags": [
+        "리서치",
+        "자동화"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P44",
+      "type": "playbook",
+      "category": "AI·앱수익화",
+      "title": "KPI 정의 자동 점검기",
+      "summary": "입력된 퍼널 수치의 분모, 기간, 단위 일치 여부를 검사한다.",
+      "action": "앱 DAU, OW DAU, 클릭, 인스톨, CV 정의를 함께 입력한다.",
+      "caution": "검토기가 숫자의 사실성을 보증하지 않는다.",
+      "source": "AppsFlyer · Metric Definitions",
+      "url": "https://www.appsflyer.com/benchmarks/metric-definitions/",
+      "tags": [
+        "AI",
+        "KPI"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P45",
+      "type": "playbook",
+      "category": "AI·앱수익화",
+      "title": "제안서 근거 추적",
+      "summary": "고객군별 맞춤 덱에도 각 주장마다 승인된 출처를 남긴다.",
+      "action": "수치 변경 시 원천 자료와 변경 이력을 기록한다.",
+      "caution": "데이터 공개 가능 범위를 확인한다.",
+      "source": "OpenAI · AI Agents Guide",
+      "url": "https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/",
+      "tags": [
+        "제안서",
+        "거버넌스"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P46",
+      "type": "playbook",
+      "category": "AI·앱수익화",
+      "title": "장기 미션 유저 경로",
+      "summary": "미션 단계별 이탈과 보상을 시각화한다.",
+      "action": "초기 진입, 핵심 단계, 장기 목표를 비교한다.",
+      "caution": "완료율과 수익은 실제 데이터로 검증한다.",
+      "source": "AppsFlyer · Metric Definitions",
+      "url": "https://www.appsflyer.com/benchmarks/metric-definitions/",
+      "tags": [
+        "long-CPE",
+        "UX"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P47",
+      "type": "playbook",
+      "category": "AI·앱수익화",
+      "title": "IAP 보호용 파일럿",
+      "summary": "기존 결제 유저에 미치는 영향을 별도 가설로 정의한다.",
+      "action": "비결제·저결제·고결제 집단의 전체 수익 변화를 비교한다.",
+      "caution": "비이용자 단순 비교 시 선택 편향에 유의한다.",
+      "source": "AppsFlyer · Metric Definitions",
+      "url": "https://www.appsflyer.com/benchmarks/metric-definitions/",
+      "tags": [
+        "IAP",
+        "수익화"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P48",
+      "type": "playbook",
+      "category": "AI·앱수익화",
+      "title": "연동 체크리스트",
+      "summary": "인증, 콜백, 중복 지급, 테스트, 장애 대응을 점검 항목으로 분리한다.",
+      "action": "실제 S2S·API 방식에 맞춰 개발팀과 확인한다.",
+      "caution": "비밀키와 개인정보를 기록하지 않는다.",
+      "source": "Google AdMob · Server Verification",
+      "url": "https://developers.google.com/admob/android/next-gen/ssv",
+      "tags": [
+        "연동",
+        "QA"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P49",
+      "type": "playbook",
+      "category": "AI·앱수익화",
+      "title": "국가별 오퍼월 UI 가설",
+      "summary": "국가별 언어, 재화, 광고 참여 맥락을 따로 검증한다.",
+      "action": "표준 진입 버튼과 현지화 문구를 비교 실험한다.",
+      "caution": "문화 차이를 고정관념으로 해석하지 않는다.",
+      "source": "Google AdMob · 보상형 광고",
+      "url": "https://support.google.com/admob/answer/7372450?hl=ko",
+      "tags": [
+        "글로벌",
+        "UX"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
+      "id": "P50",
+      "type": "playbook",
+      "category": "AI·앱수익화",
+      "title": "AI 세일즈 코치와 인간 검수",
+      "summary": "대화 메모에서 질문 공백, 약속, 모호한 설명을 찾아 체크리스트를 만든다.",
+      "action": "담당자가 수정·검수 후 공유본을 작성한다.",
+      "caution": "AI 평가를 인사 평가에 단독 활용하지 않는다.",
+      "source": "Gong · Post-call Reflection",
+      "url": "https://www.gong.io/files/gong-guide-50-essential-ask-anything-prompts-for-sales-reps.pdf",
+      "tags": [
+        "AI",
+        "코칭"
+      ],
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    }
+  ],
+  "updated": "2026-12-22"
+}
