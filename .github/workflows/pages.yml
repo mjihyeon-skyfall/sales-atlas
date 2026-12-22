@@ -23,13 +23,13 @@ jobs:
       - uses: actions/checkout@v6
         with:
           ref: main
-          fetch-depth: 0
+          fetch-depth: 1
       - name: Archive owner-submitted records
         if: github.event_name == 'issues'
         shell: bash
         run: |
           python3 - <<'PY'
-          import json, os, re
+          import json, os, re, subprocess
           from pathlib import Path
           from datetime import datetime
           from zoneinfo import ZoneInfo
@@ -42,6 +42,9 @@ jobs:
           marker = 'SALES_ATLAS_RECORD_V1\n'
           assert body.startswith(marker), 'Invalid archive submission format'
           item = json.loads(body[len(marker):])
+          subprocess.run(['node','-e',"""const valid=require('./public-check.js');
+          const record=JSON.parse(require('fs').readFileSync(0,'utf8'));
+          if(!valid(record))process.exit(1);"""],input=json.dumps(item),text=True,check=True)
           allowed_types = {'knowledge','playbook','news'}
           allowed_categories = {'세일즈 전략','협상·심리','대화·관계','KPI·파이프라인','AI·앱수익화'}
           def field(name, limit, required=False):
@@ -91,6 +94,17 @@ jobs:
             git commit -m "Archive owner submission"
             git push origin main
           fi
+      - name: Reject unsafe public data before packaging
+        run: |
+          node <<'JS'
+          const valid = require('./public-check.js');
+          const db = require('./site/data/archive.json');
+          if (Object.keys(db).some(k=>!['version','updated','items'].includes(k)) ||
+              !Number.isInteger(db.version) || !/^\d{4}-\d{2}-\d{2}$/.test(db.updated) ||
+              !Array.isArray(db.items) || !db.items.every(valid)) {
+            throw Error('Publication blocked by privacy check');
+          }
+          JS
       - name: Validate data and stage website
         run: |
           python3 - <<'PY'
@@ -107,7 +121,7 @@ jobs:
           print(f"Validated {len(ids)} archive records.")
           PY
           mkdir -p _public/site/data
-          cp index.html _public/
+          cp index.html public-check.js _public/
           cp site/data/archive.json _public/site/data/
           touch _public/.nojekyll
       - uses: actions/upload-pages-artifact@v4
