@@ -45,7 +45,7 @@ create policy cards_remove on public.atlas_cards for delete to authenticated
   using ((select atlas_private.my_role())='admin');
 
 -- The admin explicitly approves a verified account by its dashboard UUID.
-create function public.atlas_approve(member_id uuid) returns void
+create function atlas_private.approve(member_id uuid) returns void
 language plpgsql security definer set search_path='' as $$
 begin
   if atlas_private.my_role() is distinct from 'admin' then raise insufficient_privilege; end if;
@@ -53,6 +53,12 @@ begin
     then raise exception 'Verified account required'; end if;
   insert into public.atlas_members(user_id,role) values(member_id,'member') on conflict do nothing;
 end $$;
+revoke all on function atlas_private.approve(uuid) from public,anon;
+grant execute on function atlas_private.approve(uuid) to authenticated;
+create function public.atlas_approve(member_id uuid) returns void
+language sql security invoker set search_path='' as $$
+  select atlas_private.approve(member_id)
+$$;
 revoke all on function public.atlas_approve(uuid) from public,anon;
 grant execute on function public.atlas_approve(uuid) to authenticated;
 commit;

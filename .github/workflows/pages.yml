@@ -36,6 +36,26 @@ jobs:
           sudo systemctl start postgresql
           sudo -u postgres createdb atlas_test
           (cd db && sed '/^\\ir access.sql/r access.sql' test.sql | sed '/^\\ir access.sql/d') | sudo -u postgres psql -X -v ON_ERROR_STOP=1 -d atlas_test
+      - name: Check hosted authentication and anonymous access
+        if: github.event_name == 'push' && contains(github.event.head_commit.message, '[verify-auth]')
+        run: |
+          node <<'JS'
+          const {url,key}=require('./auth-config.json');
+          async function check(){
+            const get=path=>fetch(url+path,{headers:{apikey:key},redirect:'error',signal:AbortSignal.timeout(15000)});
+            const settings=await get('/auth/v1/settings');
+            if(!settings.ok) throw Error('Auth settings unavailable: '+settings.status);
+            const opts=await settings.json();
+            if(!opts.external?.email)throw Error('Email sign-in disabled');
+            console.log('Email sign-in enabled; public signup disabled:',opts.disable_signup);
+            for (const name of ['atlas_members','atlas_cards']){
+              const res=await get('/rest/v1/'+name+'?select=*&limit=0');
+              if(![401,403].includes(res.status))throw Error('Anonymous access must be denied: '+res.status);
+              console.log(name,'anonymous access denied',res.status);
+            }
+          }
+          check().catch(e=>{console.error(e.message);process.exitCode=1});
+          JS
       - name: Archive owner-submitted records
         if: github.event_name == 'issues'
         shell: bash
