@@ -50,6 +50,19 @@ dialog{background:var(--surface);color:var(--text);border:1px solid var(--line);
 @media(max-width:850px){:root{--navw:0px}.layout{display:block}.sidebar{display:none}main{padding:20px 20px 42px}.topbar{height:65px;padding:0 18px}.brand{font-size:22px}.news-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.news-mini:nth-child(3){display:none}.hero{padding:21px}.sidebar-foot{display:none}}
 @media(max-width:580px){main{padding:15px 12px 35px}.topbar{padding:0 12px}.brand{gap:8px;font-size:20px}.brand small{display:none}.brand-mark{width:31px;height:31px;font-size:19px}.header-actions{gap:6px}.header-actions .button{padding:9px;font-size:13px}.header-actions .icon-btn{width:35px;height:35px}.hero{padding:19px 15px}.hero h1{letter-spacing:-1px}.hero-stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.stat{padding:11px 9px}.stat strong{font-size:23px}.hero p:last-child{font-size:14px}.news-grid,.card-grid{grid-template-columns:1fr}.news-mini:nth-child(3){display:flex}.controls{flex-wrap:wrap}.search-wrap{flex-basis:100%}.controls select{flex:1 1 130px}.item-card h3{min-height:0}.section-heading h2{font-size:20px}.section-heading p{font-size:12px}.form-grid{grid-template-columns:1fr;gap:0}.modal-content{padding:21px}.modal-content .summary-lines{grid-template-columns:45px 1fr}.brief,.archive-section{margin-top:24px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.card-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,355px),1fr));align-items:stretch}
+.item-card{padding:20px;gap:12px}.item-card h3{min-height:0;font-size:19px}.item-card h3 button{background:none;border:0;text-align:left;padding:0;color:inherit;font:inherit;letter-spacing:inherit}.item-card h3 button:hover{color:var(--green)}
+.summary-lines,.modal-content .summary-lines{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px 12px;align-items:start;font-size:15px;line-height:1.62}
+.summary-lines dt{background:var(--greenbg);color:var(--green);border-radius:6px;font-weight:750;text-align:center;font-size:13px;line-height:24px}
+.summary-lines dd{margin:0;color:var(--secondary);white-space:pre-line}.summary-lines dt:last-of-type{background:var(--amberbg);color:var(--amber)}
+.item-card .summary-lines{margin:3px 0 7px}.card-head .meta{margin-right:auto}.card-bottom{border-top-style:dashed}.source{font-size:13px;line-height:1.65}
+#detail{width:min(760px,calc(100% - 24px));overflow:auto}#detail .modal-content{padding:0 25px 22px}#detailBody .detail-top{display:flex;gap:9px;align-items:center;flex-wrap:wrap;padding:18px 50px 15px 0;background:var(--surface);position:sticky;top:0;border-bottom:1px solid var(--line);z-index:1}
+#detail .close{position:sticky;top:12px;float:right;z-index:2;margin-right:-6px;background:var(--surface)}#detailTitle{padding:0;margin:19px 0 11px;line-height:1.4;font-size:24px}
+#detail .summary-lines{font-size:16px;gap:11px 13px;margin:21px 0}
+.detail-meta{display:grid;grid-template-columns:80px minmax(0,1fr);gap:6px 12px;border-top:1px dashed var(--line);font-size:14px;line-height:1.65;padding-top:17px}.detail-meta dd{margin:0;color:var(--secondary)}.detail-meta dt{font-weight:700}.detail-meta a{color:var(--green);text-decoration:underline;overflow-wrap:anywhere}
+.example{padding:15px 17px;margin:16px 0;border-radius:10px;background:var(--surface2);font-size:15px;line-height:1.7;white-space:pre-line}.example strong{display:block;color:var(--green);margin-bottom:4px}#detail .card-actions{border-top:1px solid var(--line);padding-top:15px;margin-top:15px}.news-mini .quick{display:flex;gap:9px;font-size:14px;color:var(--secondary)}.quick b{color:var(--green);font-size:12px;flex-shrink:0;padding-top:2px}.news-mini p{display:block;overflow:visible}
+@media(min-width:851px) and (max-width:1160px){.card-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.item-card{padding:15px}.summary-lines{grid-template-columns:44px 1fr;gap:8px}}
+@media(max-width:580px){#detail .modal-content{padding:0 16px 18px}.summary-lines,#detail .summary-lines{grid-template-columns:44px 1fr;font-size:15px;gap:9px}#detailTitle{font-size:21px}.detail-meta{grid-template-columns:68px minmax(0,1fr)}.item-card{padding:16px}}
 </style>
 </head>
 <body>
@@ -101,8 +114,10 @@ dialog{background:var(--surface);color:var(--text);border:1px solid var(--line);
 <h2 id="composeTitle">아카이브 직접 추가</h2><p class="muted">내 브라우저에 저장하거나 GitHub에 게시 요청을 할 수 있습니다. 공개 가능한 자료만 입력해 주세요.</p>
 <div class="form-grid"><label>유형<select name="type"><option value="knowledge">지식</option><option value="playbook">플레이북</option><option value="news">뉴스</option></select></label><label>카테고리<select name="category" id="formCat"></select></label></div>
 <label>제목<input name="title" required maxlength="140" placeholder="핵심 메시지가 담긴 제목"></label>
-<label>핵심 요약<textarea name="summary" required rows="3" maxlength="600"></textarea></label>
+<label>무엇 · 핵심 요약<textarea name="summary" required rows="3" maxlength="600"></textarea></label>
+<label>원리 · 배경<textarea name="principle" rows="2" maxlength="350" placeholder="왜 작동하나요? 어떤 배경이 있나요?"></textarea></label>
 <label>실전 적용 / 인사이트<textarea name="action" rows="3" maxlength="500"></textarea></label>
+<label>실전 예시 · 메모<textarea name="example" rows="2" maxlength="500" placeholder="실제 질문, 계산 예시, 실행 순서 등"></textarea></label>
 <label>주의 사항<textarea name="caution" rows="2" maxlength="300"></textarea></label>
 <div class="form-grid"><label>태그 (쉼표로 구분)<input name="tags" maxlength="100" placeholder="협상, 질문법"></label><label>출처<input name="source" maxlength="100" placeholder="작성자 또는 자료명"></label></div>
 <label>원본 URL<input name="url" type="url" maxlength="350" placeholder="https://"></label>
@@ -135,13 +150,21 @@ const localId=id=>drafts.some(d=>d.id===id)&&!sharedKeys().has(id);
 function toast(message){const t=byId('toast');t.textContent=message;t.hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>{t.hidden=true},3000)}
 function formatBadge(item){return '<span class="badge '+safe(item.type)+'">'+safe(LABELS[item.type]||item.type)+'</span>'}
 function tagButtons(item){return '<div class="tags">'+(item.tags||[]).map(t=>'<button type="button" class="tag" data-tag="'+safe(t)+'">#'+safe(t)+'</button>').join('')+'</div>'}
-function lines(item,full=false){return '<dl class="summary-lines"><dt>'+(item.type==='news'?'핵심':'요약')+'</dt><dd>'+safe(item.summary)+'</dd><dt>적용</dt><dd>'+safe(item.action||'—')+'</dd>'+(full?'<dt>주의</dt><dd>'+safe(item.caution||'—')+'</dd>':'')+'</dl>'}
+function lines(i){
+const labels=i.type==='news'?['무엇','배경','적용','주의']:['무엇','원리','적용','주의'];
+return '<dl class="summary-lines">'+[i.summary,i.principle,i.action,i.caution].map((v,k)=>v?'<dt>'+labels[k]+'</dt><dd>'+safe(v)+'</dd>':'').join('')+'</dl>'}
+function extras(i){
+const url=urlSafe(i.url);
+const row=(key,val)=>'<dt>'+key+'</dt><dd>'+safe(val)+'</dd>';
+return (i.example?'<div class="example"><strong>'+(localId(i.id)||i.status?.startsWith('직접 추가')?'메모':'실전 예시 · 응용')+'</strong>'+safe(i.example)+'</div>':'')+
+'<dl class="detail-meta">'+row('출처',i.source||'개인 기록')+row('추가',fmt(i.added))+(i.published?row('발행일',fmt(i.published)):'')+(url?row('마지막 확인',i.checkedAt?fmt(i.checkedAt):'확인일 미기록')+'<dt>'+(i.type==='playbook'?'참고 자료':'원문')+'</dt><dd><a target="_blank" rel="noopener noreferrer" href="'+safe(url)+'">'+safe(url)+'</a></dd>':'')+row('검색어',[i.category,...(i.tags||[])].join(' · '))+'</dl>'+
+'<p class="muted">'+safe(i.type==='news'?'발표 내용과 영업 적용 아이디어를 구분해 읽어 주세요.':i.type==='playbook'?'참고 자료를 응용한 실험 제안입니다. 실제 성과는 적용 환경에 따라 달라집니다.':'실전 예시는 개념을 설명하기 위한 응용 사례입니다.')+'</p>'}
 function isSaved(i){return bookmarks.has(i.id)}
 function scope(items){return items.filter(i=>type==='all'||type==='saved'&&isSaved(i)||type==='personal'&&localId(i.id)||i.type===type).filter(i=>category==='all'||i.category===category)}
 function dateLabel(item){return item.type==='news'&&item.published?'발표 '+fmt(item.published):'등록 '+fmt(item.added)}
 function sourceButton(item){return urlSafe(item.url)?'<a class="button primary" href="'+safe(urlSafe(item.url))+'" target="_blank" rel="noopener noreferrer">'+(item.type==='playbook'?'참고 자료':'원본 글')+'</a>':''}
 function renderCard(item){
- return '<article class="item-card"><div class="card-head">'+formatBadge(item)+'<span class="meta">'+safe(item.category)+'</span><button class="bookmark '+(isSaved(item)?'selected':'')+'" aria-pressed="'+isSaved(item)+'" aria-label="'+(isSaved(item)?'북마크 제거':'북마크 추가')+'" data-bookmark="'+safe(item.id)+'">'+(isSaved(item)?'★':'☆')+'</button></div><h3>'+safe(item.title)+'</h3>'+tagButtons(item)+lines(item)+'<div class="card-bottom"><div class="source">'+safe(item.source||'개인 기록')+' · '+safe(dateLabel(item))+'<br>'+safe(item.status||'')+'</div><div class="card-actions"><button type="button" class="button secondary" data-detail="'+safe(item.id)+'">자세히 보기</button>'+sourceButton(item)+'</div></div></article>';
+ return '<article class="item-card"><div class="card-head">'+formatBadge(item)+'<span class="meta">'+safe(item.category)+'</span><button class="bookmark '+(isSaved(item)?'selected':'')+'" aria-pressed="'+isSaved(item)+'" aria-label="'+(isSaved(item)?'북마크 제거':'북마크 추가')+'" data-bookmark="'+safe(item.id)+'">'+(isSaved(item)?'★':'☆')+'</button></div><h3><button type="button" data-detail="'+safe(item.id)+'">'+safe(item.title)+'</button></h3>'+tagButtons(item)+lines(item)+'<div class="card-bottom"><div class="source">'+safe(item.source||'개인 기록')+' · '+safe(dateLabel(item))+'<br>'+safe(item.status||'')+'</div><div class="card-actions"><button type="button" class="button secondary" data-detail="'+safe(item.id)+'">자세히 보기</button>'+sourceButton(item)+'</div></div></article>';
 }
 function render(){
 const items=all(), count=t=>items.filter(i=>t==='all'||i.type===t).length;
@@ -152,7 +175,7 @@ byId('saved').classList.toggle('active',type==='saved');byId('personal').classLi
 byId('savedCount').textContent=items.filter(isSaved).length;byId('personalCount').textContent=items.filter(i=>localId(i.id)).length;
 byId('stamp').textContent=data.updated?'최근 업데이트 '+fmt(data.updated):error?'불러오기 실패':'자료 불러오는 중';
 byId('brief').hidden=type!=='all'||category!=='all'||!!tag||!!query;
-byId('newsGrid').innerHTML=data.items.filter(i=>i.type==='news').sort((a,b)=>(b.published||b.added).localeCompare(a.published||a.added)).slice(0,3).map(i=>'<button class="news-mini" type="button" data-detail="'+safe(i.id)+'"><span class="date">'+safe(i.source)+' · '+safe(fmt(i.published||i.added))+'</span><strong>'+safe(i.title)+'</strong><p>'+safe(i.summary)+'</p></button>').join('')||'<p class="muted">등록된 시장 뉴스가 없습니다.</p>';
+byId('newsGrid').innerHTML=data.items.filter(i=>i.type==='news').sort((a,b)=>(b.published||b.added).localeCompare(a.published||a.added)).slice(0,3).map(i=>'<button class="news-mini" type="button" data-detail="'+safe(i.id)+'"><span class="date">'+safe(i.source)+' · '+safe(fmt(i.published||i.added))+'</span><strong>'+safe(i.title)+'</strong><p>'+safe(i.summary)+'</p>'+(i.action?'<span class="quick"><b>적용</b><span>'+safe(i.action)+'</span></span>':'')+'</button>').join('')||'<p class="muted">등록된 시장 뉴스가 없습니다.</p>';
 const scopeItems=scope(items);
 const tagStats={};scopeItems.forEach(i=>(i.tags||[]).forEach(t=>tagStats[t]=(tagStats[t]||0)+1));
 const popular=Object.keys(tagStats).sort((a,b)=>tagStats[b]-tagStats[a]||a.localeCompare(b,'ko'));
@@ -161,7 +184,7 @@ if(tag&&!visible.includes(tag)&&tagStats[tag])visible.push(tag);
 byId('typeTabs').innerHTML=kinds.map(([t,name])=>'<button type="button" class="filter '+(type===t?'active':'')+'" data-type="'+t+'" aria-pressed="'+(type===t)+'">'+(t==='all'?'전체':name)+'</button>').join('');
 byId('tags').innerHTML='<button type="button" class="filter '+(!tag?'active':'')+'" data-tag="">전체 태그</button>'+visible.map(t=>'<button type="button" class="filter '+(tag===t?'active':'')+'" data-tag="'+safe(t)+'">#'+safe(t)+' '+tagStats[t]+'</button>').join('')+(popular.length>12?'<button type="button" class="filter more" id="moreTags">'+(allTags?'태그 접기':'태그 더 보기 +'+(popular.length-12))+'</button>':'');
 byId('category').value=category;byId('sort').value=sort;
-let filtered=scopeItems.filter(i=>(!tag||i.tags?.includes(tag))&&(!query||[i.title,i.summary,i.action,i.caution,i.source,i.category,...(i.tags||[])].join(' ').toLocaleLowerCase().includes(query)));
+let filtered=scopeItems.filter(i=>(!tag||i.tags?.includes(tag))&&(!query||[i.title,i.summary,i.principle,i.example,...(i.tags||[]).map(t=>"#"+t),i.action,i.caution,i.source,i.category,...(i.tags||[])].join(' ').toLocaleLowerCase().includes(query)));
 filtered.sort(sort==='title'?(a,b)=>a.title.localeCompare(b.title,'ko'):(a,b)=>(b.added||'').localeCompare(a.added||'')||(b.published||'').localeCompare(a.published||''));
 let pages=Math.max(1,Math.ceil(filtered.length/LIMIT));page=Math.min(page,pages);
 byId('archiveTitle').textContent=kinds.find(k=>k[0]===type)?.[1]||'전체 아카이브';
@@ -173,13 +196,13 @@ byId('pagination').innerHTML=pages>1?'<button type="button" class="button second
 function switchType(t){type=t;tag='';page=1;category='all';allTags=false;render()}
 function detail(id){
  const i=all().find(x=>x.id===id);if(!i)return;
- byId('detailBody').innerHTML=formatBadge(i)+' <span class="meta">'+safe(i.category)+'</span><h2 id="detailTitle" style="margin-top:14px">'+safe(i.title)+'</h2>'+tagButtons(i)+lines(i,true)+'<div class="detail-meta"><strong>출처:</strong> '+safe(i.source||'개인 기록')+'<br><strong>등록일:</strong> '+safe(fmt(i.added))+(i.published?'<br><strong>발행일:</strong> '+safe(fmt(i.published)):'')+'<br><strong>상태:</strong> '+safe(i.status||'')+(i.type==='playbook'?'<br>참고 자료의 개념을 바탕으로 제안한 실행 아이디어이며 성과가 검증된 방법은 아닙니다.':'')+'</div><div class="card-actions">'+sourceButton(i)+'<button type="button" class="button secondary" data-bookmark="'+safe(i.id)+'">'+(isSaved(i)?'북마크 제거':'북마크 추가')+'</button>'+(localId(i.id)?'<button type="button" class="button secondary" data-publish="'+safe(i.id)+'">GitHub 게시 요청</button><button type="button" class="button secondary" data-delete="'+safe(i.id)+'">내 기록 삭제</button>':'')+'</div>';
- if(!byId('detail').open)byId('detail').showModal();
+ byId('detailBody').innerHTML='<div class="detail-top">'+formatBadge(i)+'<span class="meta">'+safe(i.source||'개인 기록')+' · '+safe(dateLabel(i))+'</span><span class="badge">'+safe(i.status||'직접 추가')+'</span></div><h2 id="detailTitle">'+safe(i.title)+'</h2>'+tagButtons(i)+lines(i)+extras(i)+'<div class="card-actions">'+sourceButton(i)+'<button type="button" class="button secondary" data-bookmark="'+safe(i.id)+'">'+(isSaved(i)?'북마크 제거':'북마크 추가')+'</button>'+(localId(i.id)?'<button type="button" class="button secondary" data-publish="'+safe(i.id)+'">GitHub 게시 요청</button><button type="button" class="button secondary" data-delete="'+safe(i.id)+'">내 기록 삭제</button>':'')+'<button type="button" class="button secondary" data-close="detail">닫기</button></div>';
+ if(!byId('detail').open){byId('detail').showModal();byId('detail').scrollTop=0}
 }
 function formRecord(){
  const form=byId('recordForm');if(!form.reportValidity())return null;const values=Object.fromEntries(new FormData(form));
  if(values.url&&!urlSafe(values.url)){byId('formMessage').textContent='http 또는 https 형식의 URL만 사용할 수 있습니다.';return null}
- return {id:'U'+Date.now()+'-'+Math.random().toString(36).slice(2,7),type:values.type,category:values.category,title:values.title.trim(),summary:values.summary.trim(),action:values.action.trim(),caution:values.caution.trim(),tags:values.tags.split(',').map(t=>t.trim()).filter(Boolean).slice(0,10),source:values.source.trim()||'개인 기록',url:values.url.trim(),added:today(),published:values.published||undefined,status:'직접 추가'};
+ return {id:'U'+Date.now()+'-'+Math.random().toString(36).slice(2,7),type:values.type,category:values.category,title:values.title.trim(),summary:values.summary.trim(),principle:values.principle.trim(),example:values.example.trim(),action:values.action.trim(),caution:values.caution.trim(),tags:values.tags.split(',').map(t=>t.trim()).filter(Boolean).slice(0,10),source:values.source.trim()||'개인 기록',url:values.url.trim(),added:today(),published:values.published||undefined,status:'직접 추가'};
 }
 function publishRecord(item){
  
