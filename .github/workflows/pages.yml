@@ -1,0 +1,128 @@
+name: Sales Atlas Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: read
+concurrency:
+  group: sales-atlas-pages
+  cancel-in-progress: false
+
+jobs:
+  prepare:
+    if: github.event_name != 'issues' || (github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, '[archive] '))
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: read
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Archive owner-submitted records
+        if: github.event_name == 'issues'
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import json, os, re
+          from pathlib import Path
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+          from urllib.parse import urlsplit
+
+          event = json.loads(Path(os.environ['GITHUB_EVENT_PATH']).read_text())
+          issue = event['issue']
+          assert issue['user']['login'] == os.environ['GITHUB_REPOSITORY_OWNER'], 'Owner submissions only'
+          body = issue.get('body') or ''
+          marker = 'SALES_ATLAS_RECORD_V1\n'
+          assert body.startswith(marker), 'Invalid archive submission format'
+          item = json.loads(body[len(marker):])
+          allowed_types = {'knowledge','playbook','news'}
+          allowed_categories = {'세일즈 전략','협상·심리','대화·관계','KPI·파이프라인','AI·앱수익화'}
+          def field(name, limit, required=False):
+              value = item.get(name, '')
+              assert isinstance(value,str), name
+              value = value.strip()
+              assert len(value) <= limit and (value or not required), name
+              return value
+          kind = field('type', 20, True)
+          cat = field('category', 40, True)
+          assert kind in allowed_types and cat in allowed_categories, 'Invalid category or type'
+          url = field('url',350)
+          if url:
+              u = urlsplit(url)
+              assert u.scheme in ('http','https') and u.netloc and not u.username and not u.password, 'Invalid URL'
+          tags = item.get('tags') or []
+          assert isinstance(tags,list) and len(tags)<=10 and all(isinstance(t,str) and len(t)<=50 for t in tags), 'Invalid tags'
+          date = datetime.now(ZoneInfo('Asia/Seoul')).date().isoformat()
+          path = Path('site/data/archive.json')
+          archive = json.loads(path.read_text())
+          user_id = field('id',80)
+          entry = {
+              'id': user_id if re.fullmatch(r'U[0-9]+-[a-z0-9]+', user_id) else 'U-issue-'+str(issue['number']),
+              'type': kind, 'category': cat, 'title': field('title',140,True),
+              'summary': field('summary',600,True), 'action': field('action',500),
+              'caution': field('caution',300), 'tags': [t.strip() for t in tags if t.strip()],
+              'source': field('source',100) or '직접 추가', 'url': url,
+              'added': date, 'status': '직접 추가 · GitHub'
+          }
+          published = field('published',10)
+          if published:
+              datetime.strptime(published,'%Y-%m-%d')
+              entry['published'] = published
+          duplicate = any(x['id']==entry['id'] or (x['title'].strip().casefold()==entry['title'].casefold() and x.get('url','')==entry['url']) for x in archive['items'])
+          if duplicate:
+              print('Already archived; no duplicate added.')
+          else:
+              archive['items'].insert(0,entry)
+              archive['updated']=date
+              path.write_text(json.dumps(archive,ensure_ascii=False,indent=2)+'\n')
+          PY
+          if ! git diff --quiet -- site/data/archive.json; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add site/data/archive.json
+            git commit -m "Archive owner submission"
+            git push origin main
+          fi
+      - name: Validate data and stage website
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          x=json.loads(Path('site/data/archive.json').read_text())
+          assert isinstance(x['items'],list)
+          ids=[i['id'] for i in x['items']]
+          assert len(ids)==len(set(ids)), 'Duplicate ID'
+          for row in x['items']:
+              assert row['type'] in ['news','knowledge','playbook']
+              assert row['title'] and row['summary'] and isinstance(row['tags'],list)
+              assert row['added']
+          print(f"Validated {len(ids)} archive records.")
+          PY
+          mkdir -p _public/site/data
+          cp index.html _public/
+          cp site/data/archive.json _public/site/data/
+          touch _public/.nojekyll
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _public
+
+  deploy:
+    needs: prepare
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
