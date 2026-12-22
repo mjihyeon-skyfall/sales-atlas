@@ -21,7 +21,7 @@ do $$ begin
  assert not has_function_privilege('anon','public.atlas_approve(uuid)','EXECUTE');
 end $$;
 insert into public.atlas_companies(name,url) values('Test','https://example.org');
-do $ begin assert not has_table_privilege('anon','public.atlas_companies','SELECT'); assert not has_table_privilege('anon','public.atlas_updates','SELECT'); end $;
+do $$ begin assert not has_table_privilege('anon','public.atlas_companies','SELECT'); assert not has_table_privilege('anon','public.atlas_updates','SELECT'); end $$;
 set role authenticated;
 set request.jwt.claim.sub='00000000-0000-4000-8000-000000000001';
 select public.atlas_approve('00000000-0000-4000-8000-000000000002');
