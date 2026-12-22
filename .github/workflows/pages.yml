@@ -48,7 +48,7 @@ jobs:
             const opts=await settings.json();
             if(!opts.external?.email)throw Error('Email sign-in disabled');
             console.log('Email sign-in enabled; public signup disabled:',opts.disable_signup);
-            for (const name of ['atlas_members','atlas_cards']){
+            for (const name of ['atlas_members','atlas_cards','atlas_companies','atlas_updates']){
               const res=await get('/rest/v1/'+name+'?select=*&limit=0');
               if(![401,403].includes(res.status))throw Error('Anonymous access must be denied: '+res.status);
               console.log(name,'anonymous access denied',res.status);
@@ -199,7 +199,7 @@ jobs:
           };
           window.addEventListener('load',async()=>{
            const el=id=>document.getElementById(id),pause=()=>new Promise(r=>setTimeout(r,30));
-           const wait=async predicate=>{for(let i=0;i<70;i++){if(predicate())return;await pause()}throw Error('timeout')};
+           const wait=async predicate=>{for(let i=0;i<200;i++){if(predicate())return;await pause()}throw Error('timeout '+predicate.toString()+' '+el('notice').textContent)};
            const key='atlas.member.session.v1';
            try{
             await wait(()=>!el('signin').hidden);
@@ -225,9 +225,24 @@ jobs:
           fixture=$!
           trap 'kill "$server" "$fixture"' EXIT
           curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:8318/members.html -o /dev/null
-          timeout 45 google-chrome --headless --disable-gpu --no-first-run --user-data-dir="$RUNNER_TEMP/session-test" --virtual-time-budget=10000 --dump-dom http://127.0.0.1:8318/members.html > "$RUNNER_TEMP/session.html"
-          grep -o 'data-result="[^"]*"' "$RUNNER_TEMP/session.html"
-          grep -q 'data-result="passed"' "$RUNNER_TEMP/session.html"
+          chromedriver --port=9515 > /dev/null 2>&1 &
+          driver=$!
+          trap 'kill "$server" "$fixture" "$driver"' EXIT
+          curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:9515/status -o /dev/null
+          python3 - <<'PY'
+          import json, time, urllib.request
+          def post(path, d):
+              req=urllib.request.Request('http://127.0.0.1:9515/session'+path,data=json.dumps(d).encode(),headers={'Content-Type':'application/json'})
+              return json.load(urllib.request.urlopen(req,timeout=25))['value']
+          sid=post('',{'capabilities':{'alwaysMatch':{'browserName':'chrome','goog:chromeOptions':{'args':['--headless','--disable-gpu']}}}})['sessionId']
+          post('/'+sid+'/url',{'url':'http://127.0.0.1:8318/members.html'})
+          for i in range(90):
+              time.sleep(0.2)
+              result=post('/'+sid+'/execute/sync',{'script':'return document.body?.dataset.result || null','args':[]})
+              if result: break
+          print('Browser session test:',result)
+          assert result=='passed'
+          PY
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _public
