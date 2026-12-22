@@ -181,6 +181,53 @@ jobs:
           assert 'hidden' in elements['room']
           print('Login form visible and protected room hidden in Chrome')
           PY
+          cp -r _public "$RUNNER_TEMP/fixture"
+          cd "$RUNNER_TEMP/fixture"
+          sed -i 's|<script src="./members.js|<script src="./fixture.js"></script><script src="./members.js|' members.html
+          cat >fixture.js <<'JS'
+          const realFetch=window.fetch;
+          let scope='member',refreshed=false;
+          const token=()=>({refresh_token:'test',access_token:'x.'+btoa(JSON.stringify({iat:Math.floor(Date.now()/1000),exp:Math.floor(Date.now()/1000)+3600,session_id:'test'}))+'.x'});
+          window.fetch=async url=>{
+           if(url.startsWith('./'))return realFetch(url);
+           if(url.includes('refresh_token'))refreshed=true;
+           let val=url.includes('/token?')?token():url.includes('/user')?{id:'test'}:
+           url.includes('atlas_members')?(scope?[{role:scope,user_id:'test'}]:[]):
+           url.includes('atlas_companies')?[{id:'f',name:'Test',aliases:[],tracking:true}]:
+           url.includes('atlas_updates')?[{company_id:'f',id:'c',kind:'Test',title:'Test news',url:'https://example.org'}]:[];
+           return new Response(JSON.stringify(val))
+          };
+          window.addEventListener('load',async()=>{
+           const el=id=>document.getElementById(id),pause=()=>new Promise(r=>setTimeout(r,30));
+           const wait=async predicate=>{for(let i=0;i<70;i++){if(predicate())return;await pause()}throw Error('timeout')};
+           const key='atlas.member.session.v1';
+           try{
+            await wait(()=>!el('signin').hidden);
+            if(!sessionStorage.getItem('reloaded')){
+              el('mail').value='test@example.org';el('pass').value='demo';el('enter').click();
+              await wait(()=>!el('room').hidden);
+              const s=JSON.parse(localStorage.getItem(key));
+              if(!el('manage').hidden||!el('feed').textContent.includes('Test news')||Math.abs(s.end-Date.now()-86400000)>10000)throw Error('member');
+              sessionStorage.setItem('reloaded','1');s.expires=Date.now();localStorage.setItem(key,JSON.stringify(s));location.reload();return;
+            }
+            await wait(()=>!el('room').hidden);
+            if(!refreshed)throw Error('refresh');
+            scope='';el('refresh').click();await wait(()=>el('room').hidden);
+            if(localStorage.getItem(key)||el('feed').textContent)throw Error('revoke');
+            scope='admin';el('mail').value='test@example.org';el('pass').value='demo';el('enter').click();
+            await wait(()=>!el('manage').hidden);el('exit').click();
+            if(!el('room').hidden||localStorage.getItem(key))throw Error('logout');
+            document.body.dataset.result='passed';
+           }catch(e){document.body.dataset.result=e.message}
+          });
+          JS
+          python3 -m http.server 8318 --bind 127.0.0.1 > /dev/null 2>&1 &
+          fixture=$!
+          trap 'kill "$server" "$fixture"' EXIT
+          curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:8318/members.html -o /dev/null
+          timeout 45 google-chrome --headless --disable-gpu --no-first-run --user-data-dir="$RUNNER_TEMP/session-test" --virtual-time-budget=10000 --dump-dom http://127.0.0.1:8318/members.html > "$RUNNER_TEMP/session.html"
+          grep -o 'data-result="[^"]*"' "$RUNNER_TEMP/session.html"
+          grep -q 'data-result="passed"' "$RUNNER_TEMP/session.html"
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _public

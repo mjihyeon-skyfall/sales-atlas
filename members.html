@@ -28,13 +28,20 @@ label{display:grid;gap:6px;font-size:14px;margin:14px 0}input,textarea,select{wi
 #notice{margin:12px auto;color:var(--amber);text-align:center}article p{white-space:pre-wrap;line-height:1.8}article small,.accent,summary{color:var(--green);font-weight:700}article h3{margin-top:10px}
 details{margin:12px 0}summary{cursor:pointer}.full{width:100%}#membersList{font-size:13px}#loginPanel .button{margin-top:8px}
 @media(max-width:550px){.topbar{padding:0 14px}.brand{font-size:19px}.brand-mark{width:30px;height:30px}.panel,article{padding:16px}#loginPanel{margin-top:5vh}}
+
+#feed{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(380px,100%),1fr));gap:14px;margin:14px 0}
+#feed article{display:flex;flex-direction:column;gap:10px}#feed h3,#feed p{margin:0}#feed .row{margin:auto 0 0;padding-top:6px}#tabs{padding-bottom:16px;border-bottom:1px solid var(--line)}#tabs .button{flex:1}
+#feed b{font-size:12px;display:inline-block;color:var(--green);background:var(--greenbg);margin-right:8px;border-radius:5px;padding:2px 7px}
+#feed .source{font-size:12px;color:var(--muted)}#feed .tag{font-size:13px;color:var(--green);font-weight:bold}
+#feed :target{border-color:var(--green)}#totals{color:var(--muted)}#notice{position:sticky;top:0;z-index:10;background:var(--bg)}
+@media(max-width:460px){#tabs .button{padding:9px 6px;font-size:13px}#tabs{gap:5px}#heading{width:100%}}
 </style></head>
 <body><header class="topbar"><a class="brand" href="./"><span class="brand-mark">S</span><span>Sales<span class="brand-accent">Atlas</span></span></a><a class="button secondary" href="./">공개 아카이브</a></header>
 <main>
 <section class="panel" id="loginPanel">
-<p class="accent">MEMBERS ONLY</p><h1>회원 공간 로그인</h1>
-<p id="intro">인증 설정을 확인하고 있습니다.</p>
-<form id="signin" hidden autocomplete="off">
+<p class="accent">MEMBERS ONLY</p><h1>팀 라이브러리 로그인</h1>
+<p id="intro">승인된 계정만 열람할 수 있습니다.</p>
+<p>로그인 후 24시간 동안 이 브라우저에서 유지됩니다. 공용 기기에서는 사용 후 로그아웃하세요.</p><form id="signin" hidden autocomplete="off">
 <label>이메일<input id="mail" type="email" autocomplete="username" required></label>
 <label>비밀번호<input id="pass" type="password" autocomplete="current-password" required></label>
 <button class="button primary full" id="enter">로그인</button></form>
@@ -42,9 +49,21 @@ details{margin:12px 0}summary{cursor:pointer}.full{width:100%}#membersList{font-
 <p id="notice" role="status" aria-live="polite"></p>
 <section id="room" hidden>
 <div class="row"><h1 id="heading"></h1><button class="button secondary" id="refresh">새로고침</button><button class="button secondary" id="exit">로그아웃</button></div>
-<small>이 페이지에서만 로그인 상태가 유지됩니다. 새로고침하거나 15분간 활동이 없으면 다시 로그인해야 합니다.</small>
+<small id="sessionInfo"></small>
+<div class="row" id="tabs"><button class="button" id="newsTab">기업 동향</button><button class="button" id="directoryTab">기업 목록</button><button class="button" id="notesTab">비공개 자료</button></div>
+<section id="intelligence">
+<div class="row"><input type="search" id="lookup" aria-label="기업 검색" placeholder="기업명, 서비스명, 기사 내용 검색" autocomplete="off"><select id="kind" aria-label="자료 종류"><option value="">전체 소식</option><option>기업 소식</option><option>유관 정보</option></select></div>
+<p id="totals"></p><div id="feed"></div>
+<button class="button secondary" id="more" hidden>더 보기</button></section>
+
+<details id="controls" class="panel"><summary>계정 및 자료 관리</summary>
 <details class="panel"><summary>비밀번호 변경</summary><form id="change"><label>새 비밀번호<input type="password" id="newPass" minlength="12" autocomplete="new-password" required></label><button class="button primary">변경 후 로그아웃</button></form></details>
 <section id="manage" hidden>
+<details class="panel"><summary>모니터링 기업 등록</summary><form id="addFirm" autocomplete="off">
+<label>확인한 공식 기업명<input id="firmName" maxlength="120" required></label>
+<label>서비스명과 영문명 (쉼표로 구분)<input id="aliases" maxlength="300"></label>
+<label>기업 확인용 공식 링크<input type="url" id="official" placeholder="https://" required></label>
+<button class="button primary">등록하고 매일 확인</button></form></details>
 <details class="panel" id="editor"><summary>비공개 카드 작성 · 수정</summary>
 <form id="entry" autocomplete="off"><label>공개 범위<select id="audience"><option value="admin">관리자만</option><option value="team">승인된 팀원과 관리자</option></select></label>
 <label>카테고리<input id="categoryPrivate" maxlength="60" required></label>
@@ -55,6 +74,6 @@ details{margin:12px 0}summary{cursor:pointer}.full{width:100%}#membersList{font-
 <p>Supabase에서 이메일을 확인한 계정의 사용자 ID를 입력하세요. 승인하면 팀 자료를 읽을 수 있습니다.</p>
 <form id="approve" class="row"><input aria-label="사용자 ID" placeholder="사용자 UUID" id="uid" required autocomplete="off"><button class="button primary">팀원 승인</button></form>
 <div id="membersList"></div></details></section>
-<div class="row"><input type="search" aria-label="비공개 자료 검색" id="queryPrivate" placeholder="제목, 내용, 카테고리 검색" autocomplete="off"><select id="filterPrivate" aria-label="카테고리 선택"></select></div>
-<div id="cardsPrivate"></div>
-</section></main><script src="./members.js"></script></body></html>
+</details><section id="noteList" hidden><div class="row"><input type="search" aria-label="비공개 자료 검색" id="queryPrivate" placeholder="제목, 내용, 카테고리 검색" autocomplete="off"><select id="filterPrivate" aria-label="카테고리 선택"></select></div>
+<div id="cardsPrivate"></div></section>
+</section></main><script src="./members.js?v=24h1"></script></body></html>

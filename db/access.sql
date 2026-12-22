@@ -61,4 +61,48 @@ language sql security invoker set search_path='' as $$
 $$;
 revoke all on function public.atlas_approve(uuid) from public,anon;
 grant execute on function public.atlas_approve(uuid) to authenticated;
+create or replace function atlas_private.my_role() returns text
+language sql stable security definer set search_path = '' as $$
+ select m.role from public.atlas_members m
+ join auth.sessions s on s.user_id=m.user_id
+ where m.user_id=auth.uid() and s.id=(auth.jwt()->>'session_id')::uuid
+ and s.created_at > now()-interval '24 hours'
+ and (s.not_after is null or s.not_after>now())
+$$;
+alter policy membership_read on public.atlas_members using (
+ (select atlas_private.my_role())='admin' or
+ (user_id=(select auth.uid()) and (select atlas_private.my_role())='member')
+);
+create table public.atlas_companies (
+ id uuid primary key default gen_random_uuid(),
+ name text not null unique check(length(trim(name)) between 1 and 120),
+ aliases text[] not null default '{}',
+ url text not null check(url like 'https://%'),
+ tracking boolean not null default true
+);
+create table public.atlas_updates (
+ id uuid primary key default gen_random_uuid(),
+ company_id uuid not null references public.atlas_companies(id) on delete restrict,
+ kind text not null check(kind in ('기업 소식','유관 정보')),
+ title text not null check(length(trim(title)) between 1 and 200),
+ summary text not null, impact text not null, action text not null, caution text not null,
+ source text not null, url text not null check(url like 'https://%'),
+ published date not null, added timestamptz not null default now(),
+ unique(company_id,url),unique(company_id,title)
+);
+create index atlas_updates_latest on public.atlas_updates(published desc,id);
+alter table public.atlas_companies enable row level security;
+revoke all on public.atlas_companies from public,anon,authenticated;
+grant select,insert,update,delete on public.atlas_companies to authenticated;
+create policy team_read on public.atlas_companies for select to authenticated using ((select atlas_private.my_role()) in ('admin','member'));
+create policy admin_add on public.atlas_companies for insert to authenticated with check ((select atlas_private.my_role())='admin');
+create policy admin_change on public.atlas_companies for update to authenticated using ((select atlas_private.my_role())='admin') with check ((select atlas_private.my_role())='admin');
+create policy admin_delete on public.atlas_companies for delete to authenticated using ((select atlas_private.my_role())='admin');
+alter table public.atlas_updates enable row level security;
+revoke all on public.atlas_updates from public,anon,authenticated;
+grant select,insert,update,delete on public.atlas_updates to authenticated;
+create policy team_read on public.atlas_updates for select to authenticated using ((select atlas_private.my_role()) in ('admin','member'));
+create policy admin_add on public.atlas_updates for insert to authenticated with check ((select atlas_private.my_role())='admin');
+create policy admin_change on public.atlas_updates for update to authenticated using ((select atlas_private.my_role())='admin') with check ((select atlas_private.my_role())='admin');
+create policy admin_delete on public.atlas_updates for delete to authenticated using ((select atlas_private.my_role())='admin');
 commit;
