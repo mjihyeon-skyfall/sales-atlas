@@ -156,6 +156,31 @@ jobs:
           cp index.html public-check.js members.html members.js auth-config.json _public/
           cp site/data/archive.json _public/site/data/
           touch _public/.nojekyll
+      - name: Verify that Chrome can load the member sign-in form
+        run: |
+          set -euo pipefail
+          python3 -m http.server 8317 --bind 127.0.0.1 --directory _public > /dev/null 2>&1 &
+          server=$!
+          trap 'kill "$server"' EXIT
+          curl -fsS --retry 5 --retry-connrefused http://127.0.0.1:8317/members.html -o /dev/null
+          timeout 45 google-chrome --headless --disable-gpu --no-first-run --user-data-dir="$RUNNER_TEMP/login-test" --virtual-time-budget=6000 --dump-dom http://127.0.0.1:8317/members.html > "$RUNNER_TEMP/login.html"
+          python3 - "$RUNNER_TEMP/login.html" <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          import sys
+          elements = {}
+          class Parser(HTMLParser):
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if 'id' in a:
+                      elements[a['id']] = a
+          Parser().feed(Path(sys.argv[1]).read_text())
+          for name in ['loginPanel','signin','mail','pass','enter']:
+              assert 'hidden' not in elements[name], name
+          assert elements['pass']['type'] == 'password'
+          assert 'hidden' in elements['room']
+          print('Login form visible and protected room hidden in Chrome')
+          PY
       - uses: actions/upload-pages-artifact@v4
         with:
           path: _public
