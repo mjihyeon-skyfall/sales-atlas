@@ -67,6 +67,7 @@ jobs:
               'id': user_id if re.fullmatch(r'U[0-9]+-[a-z0-9]+', user_id) else 'U-issue-'+str(issue['number']),
               'type': kind, 'category': cat, 'title': field('title',140,True),
               'summary': field('summary',600,True), 'action': field('action',500),
+              'principle': field('principle',350), 'example': field('example',500),
               'caution': field('caution',300), 'tags': [t.strip() for t in tags if t.strip()],
               'source': field('source',100) or '직접 추가', 'url': url,
               'added': date, 'status': '직접 추가 · GitHub'
