@@ -24,6 +24,18 @@ jobs:
         with:
           ref: main
           fetch-depth: 1
+      - name: Check member application and database permissions
+        run: |
+          node --check members.js
+          node <<'JS'
+          const c = require('./auth-config.json');
+          if(Object.keys(c).length && (Object.keys(c).sort().join()!=='key,url' ||
+             !/^https:\/\/[a-z0-9]{20}\.supabase\.co$/.test(c.url) ||
+             !/^sb_publishable_[A-Za-z0-9_-]{15,}$/.test(c.key))) throw Error('Invalid public auth configuration');
+          JS
+          sudo systemctl start postgresql
+          sudo -u postgres createdb atlas_test
+          (cd db && sed '/^\\ir access.sql/r access.sql' test.sql | sed '/^\\ir access.sql/d') | sudo -u postgres psql -X -v ON_ERROR_STOP=1 -d atlas_test
       - name: Archive owner-submitted records
         if: github.event_name == 'issues'
         shell: bash
@@ -121,7 +133,7 @@ jobs:
           print(f"Validated {len(ids)} archive records.")
           PY
           mkdir -p _public/site/data
-          cp index.html public-check.js _public/
+          cp index.html public-check.js members.html members.js auth-config.json _public/
           cp site/data/archive.json _public/site/data/
           touch _public/.nojekyll
       - uses: actions/upload-pages-artifact@v4

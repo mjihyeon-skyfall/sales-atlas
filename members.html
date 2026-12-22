@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src https://*.supabase.co; base-uri 'none'; form-action 'none'">
+<title>회원 공간 · Sales Atlas</title>
+<style>:root{color-scheme:dark;--bg:#101622;--sidebar:#111a29;--surface:#182334;--surface2:#1d2b3d;--line:#2a394e;--text:#f0f5fa;--secondary:#c1ccdd;--muted:#94a5be;--green:#74dfb8;--greenbg:#21483f;--blue:#91bafa;--bluebg:#263b5c;--amber:#f3c87b;--amberbg:#4c3b23;--shadow:0 14px 45px #05081354;--navw:230px;font-family:Inter,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light;--bg:#f2f5f6;--sidebar:#fff;--surface:#fff;--surface2:#eef3f5;--line:#d6e0e7;--text:#152635;--secondary:#334957;--muted:#627482;--green:#087e67;--greenbg:#d9f4eb;--blue:#235a9e;--bluebg:#e1ecfa;--amber:#845907;--amberbg:#f9efd5;--shadow:0 12px 44px #233d5412}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-size:16px;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit;text-decoration:none}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{opacity:.42;cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--green);outline-offset:2px}
+button{appearance:none}
+.topbar{height:74px;position:sticky;top:0;z-index:8;display:flex;align-items:center;justify-content:space-between;padding:0 28px;border-bottom:1px solid var(--line);background:var(--sidebar)}
+.brand{display:flex;align-items:center;gap:12px;font-size:24px;font-weight:800;letter-spacing:-1.15px;line-height:1.02}
+.brand-mark{display:grid;place-items:center;width:37px;height:37px;border-radius:10px;background:var(--green);color:#102c27;font-size:23px;font-weight:900}
+.brand-accent{color:var(--green)}
+.brand small{display:block;font-size:10px;color:var(--muted);letter-spacing:1.2px;font-weight:650;margin-top:6px}
+.button{font-weight:700;border-radius:9px;border:1px solid var(--line);padding:10px 15px;display:inline-flex;align-items:center;justify-content:center;gap:5px;font-size:14px;white-space:nowrap}
+.primary{background:var(--green);border-color:var(--green);color:#102c27}.secondary{background:var(--surface2);color:var(--text)}.ghost{background:transparent;color:var(--green)}
+input,textarea,select{background:var(--surface);color:var(--text);border:1px solid var(--line);padding:10px 12px;border-radius:8px;min-width:0}textarea{resize:vertical}select{appearance:none;padding-right:31px;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 16px) 50%,calc(100% - 11px) 50%;background-size:5px 5px;background-repeat:no-repeat;font-size:14px}
+dialog{background:var(--surface);color:var(--text);border:1px solid var(--line);border-radius:17px;width:min(680px,calc(100% - 24px));max-height:90vh;padding:0;box-shadow:var(--shadow)}dialog::backdrop{background:#060910b9}.modal-content{padding:27px;position:relative}.modal-content h2{padding-right:43px;margin:0 0 12px;font-size:25px;letter-spacing:-.6px}.modal-content .close{position:absolute;right:17px;top:17px}.modal-content label{display:block;color:var(--secondary);font-size:13px;margin-top:12px;font-weight:650}.modal-content label input,.modal-content label select,.modal-content label textarea{display:block;width:100%;margin-top:5px;font-weight:400;font-size:15px}.modal-content .summary-lines{font-size:16px;margin:18px 0 20px;grid-template-columns:61px 1fr}.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.form-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:20px}.detail-meta{border-top:1px solid var(--line);padding-top:13px;margin-bottom:16px;font-size:13px;color:var(--muted);line-height:1.9}.toast{position:fixed;bottom:18px;right:18px;background:var(--surface2);border:1px solid var(--line);padding:12px 20px;border-radius:12px;color:var(--text);box-shadow:var(--shadow);z-index:30}.toast[hidden]{display:none}footer{border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:12px;padding:20px}
+[hidden]{display:none!important}main{max-width:1040px;margin:4vh auto;padding:0 18px}
+.panel,article{border:1px solid var(--line);border-radius:16px;background:var(--surface);padding:22px}
+#loginPanel{max-width:450px;margin:10vh auto 0}h1,h2,h3,p{margin:0 0 12px}h1{letter-spacing:-1px;font-size:26px}p,small{color:var(--secondary);font-size:14px}
+label{display:grid;gap:6px;font-size:14px;margin:14px 0}input,textarea,select{width:100%;background:var(--surface2);color:var(--text);border:1px solid var(--line);border-radius:9px;padding:12px}
+.row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:12px 0}.row input{flex:2;min-width:165px}.row select{flex:1;min-width:130px}
+#cardsPrivate{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));gap:14px}
+#notice{margin:12px auto;color:var(--amber);text-align:center}article p{white-space:pre-wrap;line-height:1.8}article small,.accent,summary{color:var(--green);font-weight:700}article h3{margin-top:10px}
+details{margin:12px 0}summary{cursor:pointer}.full{width:100%}#membersList{font-size:13px}#loginPanel .button{margin-top:8px}
+@media(max-width:550px){.topbar{padding:0 14px}.brand{font-size:19px}.brand-mark{width:30px;height:30px}.panel,article{padding:16px}#loginPanel{margin-top:5vh}}
+</style></head>
+<body><header class="topbar"><a class="brand" href="./"><span class="brand-mark">S</span><span>Sales<span class="brand-accent">Atlas</span></span></a><a class="button secondary" href="./">공개 아카이브</a></header>
+<main>
+<section class="panel" id="loginPanel">
+<p class="accent">MEMBERS ONLY</p><h1>회원 공간 로그인</h1>
+<p id="intro">현재 인증 설정 중입니다. 설정이 끝나면 승인된 계정으로 로그인할 수 있습니다.</p>
+<form id="signin" hidden autocomplete="off">
+<label>이메일<input id="mail" type="email" autocomplete="username" required></label>
+<label>비밀번호<input id="pass" type="password" autocomplete="current-password" required></label>
+<button class="button primary full" id="enter">로그인</button></form>
+</section>
+<p id="notice" role="status" aria-live="polite"></p>
+<section id="room" hidden>
+<div class="row"><h1 id="heading"></h1><button class="button secondary" id="refresh">새로고침</button><button class="button secondary" id="exit">로그아웃</button></div>
+<small>이 페이지에서만 로그인 상태가 유지됩니다. 새로고침하거나 15분간 활동이 없으면 다시 로그인해야 합니다.</small>
+<details class="panel"><summary>비밀번호 변경</summary><form id="change"><label>새 비밀번호<input type="password" id="newPass" minlength="12" autocomplete="new-password" required></label><button class="button primary">변경 후 로그아웃</button></form></details>
+<section id="manage" hidden>
+<details class="panel" id="editor"><summary>비공개 카드 작성 · 수정</summary>
+<form id="entry" autocomplete="off"><label>공개 범위<select id="audience"><option value="admin">관리자만</option><option value="team">승인된 팀원과 관리자</option></select></label>
+<label>카테고리<input id="categoryPrivate" maxlength="60" required></label>
+<label>제목<input id="subject" maxlength="160" required></label>
+<label>내용<textarea id="bodyPrivate" rows="6" maxlength="12000" required></textarea></label>
+<div class="row"><button class="button primary" id="save">저장</button><button class="button secondary" type="reset">취소</button></div></form></details>
+<details class="panel"><summary>팀원 승인 및 권한 회수</summary>
+<p>Supabase에서 이메일을 확인한 계정의 사용자 ID를 입력하세요. 승인하면 팀 자료를 읽을 수 있습니다.</p>
+<form id="approve" class="row"><input aria-label="사용자 ID" placeholder="사용자 UUID" id="uid" required autocomplete="off"><button class="button primary">팀원 승인</button></form>
+<div id="membersList"></div></details></section>
+<div class="row"><input type="search" aria-label="비공개 자료 검색" id="queryPrivate" placeholder="제목, 내용, 카테고리 검색" autocomplete="off"><select id="filterPrivate" aria-label="카테고리 선택"></select></div>
+<div id="cardsPrivate"></div>
+</section></main><script src="./members.js"></script></body></html>
