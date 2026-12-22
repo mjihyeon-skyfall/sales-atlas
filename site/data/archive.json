@@ -2,6 +2,99 @@
   "version": 1,
   "items": [
     {
+      "id": "20261222N01",
+      "type": "news",
+      "category": "AI·앱수익화",
+      "title": "LINE야후, 관심 주제를 요약해 주는 Agent i 기능 출시",
+      "summary": "300개 이상의 주제 중 관심사를 선택하면 AI가 여러 기사와 웹 자료를 정리해 배경과 함께 전달한다.",
+      "action": "일본 잠재 고객의 신사업 소식을 추적할 때는 발표 내용과 도입을 확인할 질문을 한 줄씩 짝지어 기록한다.",
+      "caution": "특정 기업이나 산업을 모두 지원하는지 먼저 확인한다.",
+      "tags": [
+        "AI 에이전트",
+        "일본",
+        "리서치"
+      ],
+      "source": "LINE야후",
+      "url": "https://www.lycorp.co.jp/ja/news/release/021082/",
+      "added": "2026-12-22",
+      "published": "2026-12-21",
+      "status": "공식 발표"
+    },
+    {
+      "id": "20261222N02",
+      "type": "news",
+      "category": "AI·앱수익화",
+      "title": "카카오, 채팅 상담에서 주문까지 연결하는 카나나 비즈니스 커넥트 공개",
+      "summary": "카카오톡 채널에서 AI가 상품을 추천하고 주문을 돕는다. 이용자는 주문 내역과 금액을 확인한 뒤 카카오페이 결제를 직접 승인한다.",
+      "action": "커머스 파트너에게 상담 이후 주문을 포기하는 구간과 결제 완료를 측정하는 방식을 물어본다.",
+      "caution": "사업자별 지원 범위와 실제 전환율 개선 여부는 따로 확인해야 한다.",
+      "tags": [
+        "AI 에이전트",
+        "커머스",
+        "한국"
+      ],
+      "source": "카카오",
+      "url": "https://www.kakaocorp.com/page/detail/12231?lang=KOR",
+      "added": "2026-12-22",
+      "published": "2026-12-16",
+      "status": "공식 발표"
+    },
+    {
+      "id": "20261222N03",
+      "type": "news",
+      "category": "AI·앱수익화",
+      "title": "LINE야후, 광고에서 공식 계정 채팅으로 연결하는 상품 발표",
+      "summary": "일본 LINE야후의 디스플레이 광고에서 이용자가 기업의 LINE 공식 계정 대화방으로 이동해 상담을 시작할 수 있다.",
+      "action": "상담형 캠페인 제안서에 대화 시작률과 유효 상담당 비용을 함께 넣는다.",
+      "caution": "광고 클릭과 실제 메시지 발송을 별도 이벤트로 구분한다.",
+      "tags": [
+        "일본",
+        "리드발굴",
+        "대화형 광고"
+      ],
+      "source": "LINE야후",
+      "url": "https://www.lycorp.co.jp/ja/news/release/021045/",
+      "added": "2026-12-22",
+      "published": "2026-12-10",
+      "status": "공식 발표"
+    },
+    {
+      "id": "20261222K01",
+      "type": "knowledge",
+      "category": "KPI·파이프라인",
+      "title": "A/B 테스트에서 1위인 안을 바로 적용해도 될까?",
+      "summary": "Firebase는 주목표 지표로 우세한 안을 판정한다. 다른 지표의 악화 가능성은 배포 결정 단계에서 따로 살펴야 한다.",
+      "action": "무료 충전소 진입률이 오른 경우에도 유저당 총매출과 잔존율의 변화 범위를 확인한다.",
+      "caution": "신뢰구간이 넓으면 하락 위험을 배제하기 어렵다. 허용할 손실 폭을 실험 전에 정한다.",
+      "tags": [
+        "AB테스트",
+        "리텐션",
+        "KPI"
+      ],
+      "source": "Firebase · A/B Testing",
+      "url": "https://firebase.google.com/docs/ab-testing/ab-concepts",
+      "added": "2026-12-22",
+      "status": "출처 기반 요약"
+    },
+    {
+      "id": "20261222P01",
+      "type": "playbook",
+      "category": "AI·앱수익화",
+      "title": "보상 안내 푸시 실험에서 클릭 이후까지 추적하기",
+      "summary": "같은 혜택을 ‘받을 수 있는 보상’과 ‘보상의 사용처’ 중심으로 나눠 안내하고 어느 쪽이 첫 미션 완료로 이어지는지 비교한다.",
+      "action": "수신 동의자를 무작위로 나누고 발송 시간과 혜택은 고정한다. 각 그룹 전체 인원 중 24시간 내 첫 미션 완료 비율과 D7 잔존율을 비교한다.",
+      "caution": "미션 이벤트 수집을 먼저 검증하고 클릭한 사람만 분모에 넣지 않는다. 24시간은 실험용 가정이다.",
+      "tags": [
+        "AB테스트",
+        "푸시",
+        "오퍼월"
+      ],
+      "source": "Firebase · Cloud Messaging 실험",
+      "url": "https://firebase.google.com/docs/ab-testing/abtest-with-console",
+      "added": "2026-12-22",
+      "status": "실행 아이디어 · 검증 전"
+    },
+    {
       "title": "AppLovin, Criteo 인수 구속력 있는 제안 발표",
       "published": "2026-12-16",
       "source": "AppLovin 투자자 공시",
